@@ -106,26 +106,6 @@
       "total": 101500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226060302"
     },
-    "20_522_0:000000401": {
-      "access": [
-        "東急世田谷線「若林」駅 徒歩6分",
-        "東急田園都市線ほか「三軒茶屋」駅 徒歩14分"
-      ],
-      "area": 27.0,
-      "commonfee": 6300,
-      "danchi_id": "20_522_0",
-      "danchi_name": "世田谷通りシティハイツ若林",
-      "floor": 4,
-      "floor_all": 7,
-      "group": "東京23区:112",
-      "key": "20_522_0:000000401",
-      "layout": "1K",
-      "rent": 105700,
-      "room_id": "000000401",
-      "room_name": "401号室",
-      "total": 112000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5220_room.html?JKSS=000000401"
-    },
     "20_640_0:000040302": {
       "access": [
         "JR常磐線「金町」駅 徒歩9～11分",

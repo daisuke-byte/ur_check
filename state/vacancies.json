@@ -5,27 +5,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_130_0:000027503": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
-        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
-        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
-      ],
-      "area": 39.0,
-      "commonfee": 3500,
-      "danchi_id": "20_130_0",
-      "danchi_name": "竹の塚第一",
-      "floor": 5,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_130_0:000027503",
-      "layout": "2DK",
-      "rent": 73600,
-      "room_id": "000027503",
-      "room_name": "27号棟503号室",
-      "total": 77100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000027503"
-    },
     "20_131_0:000017302": {
       "access": [
         "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
@@ -44,26 +23,6 @@
       "room_name": "17号棟302号室",
       "total": 107500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000017302"
-    },
-    "20_216_0:030019401": {
-      "access": [
-        "日暮里舎人ライナー「西新井大師西」駅 徒歩2～6分",
-        "東武伊勢崎線「西新井」駅バス9分 徒歩2～6分"
-      ],
-      "area": 41.0,
-      "commonfee": 3300,
-      "danchi_id": "20_216_0",
-      "danchi_name": "江北六丁目",
-      "floor": 4,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_216_0:030019401",
-      "layout": "2DK",
-      "rent": 77300,
-      "room_id": "030019401",
-      "room_name": "30-19号棟401号室",
-      "total": 80600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2160_room.html?JKSS=030019401"
     },
     "20_476_0:000190310": {
       "access": [
@@ -85,26 +44,25 @@
       "total": 136800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4760_room.html?JKSS=000190310"
     },
-    "20_566_0:000040304": {
+    "20_502_0:000030310": {
       "access": [
-        "東武大師線「大師前」駅 徒歩5～8分",
-        "日暮里舎人ライナー「西新井大師西」駅 徒歩17～18分",
-        "東武伊勢崎線「西新井」駅 徒歩13～15分"
+        "JR総武線快速「新小岩」駅 徒歩9～11分",
+        "JR総武線「新小岩」駅 徒歩9～11分"
       ],
-      "area": 50.0,
-      "commonfee": 5300,
-      "danchi_id": "20_566_0",
-      "danchi_name": "フレール西新井第一",
+      "area": 45.0,
+      "commonfee": 4300,
+      "danchi_id": "20_502_0",
+      "danchi_name": "アーバンライフ東新小岩",
       "floor": 3,
-      "floor_all": 8,
-      "group": "東京23区:121",
-      "key": "20_566_0:000040304",
-      "layout": "1LDK",
-      "rent": 101600,
-      "room_id": "000040304",
-      "room_name": "4号棟304号室",
-      "total": 106900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5660_room.html?JKSS=000040304"
+      "floor_all": 7,
+      "group": "東京23区:122",
+      "key": "20_502_0:000030310",
+      "layout": "1DK",
+      "rent": 135900,
+      "room_id": "000030310",
+      "room_name": "3号棟310号室",
+      "total": 140200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5020_room.html?JKSS=000030310"
     },
     "20_640_0:000040302": {
       "access": [
@@ -125,26 +83,6 @@
       "room_name": "4号棟302号室",
       "total": 143390,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6400_room.html?JKSS=000040302"
-    },
-    "20_700_0:000010502": {
-      "access": [
-        "JR常磐線「綾瀬」駅 徒歩12～16分",
-        "東京メトロ千代田線「綾瀬」駅 徒歩12～16分"
-      ],
-      "area": 59.0,
-      "commonfee": 5500,
-      "danchi_id": "20_700_0",
-      "danchi_name": "パークタウン東綾瀬",
-      "floor": 5,
-      "floor_all": 10,
-      "group": "東京23区:121",
-      "key": "20_700_0:000010502",
-      "layout": "1LDK",
-      "rent": 147500,
-      "room_id": "000010502",
-      "room_name": "1号棟502号室",
-      "total": 153000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7000_room.html?JKSS=000010502"
     }
   }
 }

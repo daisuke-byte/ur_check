@@ -104,26 +104,6 @@
       "total": 101500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226060302"
     },
-    "20_225_0:229020702": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 7,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:229020702",
-      "layout": "1DK",
-      "rent": 77100,
-      "room_id": "229020702",
-      "room_name": "2-29-2号棟702号室",
-      "total": 81300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=229020702"
-    },
     "20_566_0:000040304": {
       "access": [
         "東武大師線「大師前」駅 徒歩5～8分",

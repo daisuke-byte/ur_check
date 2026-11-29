@@ -5,6 +5,27 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_130_0:000027503": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
+        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
+        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
+      ],
+      "area": 39.0,
+      "commonfee": 3500,
+      "danchi_id": "20_130_0",
+      "danchi_name": "竹の塚第一",
+      "floor": 5,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_130_0:000027503",
+      "layout": "2DK",
+      "rent": 73600,
+      "room_id": "000027503",
+      "room_name": "27号棟503号室",
+      "total": 77100,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000027503"
+    },
     "20_131_0:000017302": {
       "access": [
         "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
@@ -24,47 +45,24 @@
       "total": 107500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000017302"
     },
-    "20_178_0:000010536": {
+    "20_160_0:000006106": {
       "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
+        "東武伊勢崎線「西新井」駅 徒歩8～13分"
       ],
-      "area": 54.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 5,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_178_0:000010536",
+      "area": 40.0,
+      "commonfee": 4270,
+      "danchi_id": "20_160_0",
+      "danchi_name": "栗原",
+      "floor": 1,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_160_0:000006106",
       "layout": "2DK",
-      "rent": 112300,
-      "room_id": "000010536",
-      "room_name": "1号棟536号室",
-      "total": 116200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000010536"
-    },
-    "20_178_0:000070918": {
-      "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
-      ],
-      "area": 50.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 9,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070918",
-      "layout": "2LDK",
-      "rent": 101400,
-      "room_id": "000070918",
-      "room_name": "7号棟918号室",
-      "total": 105300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070918"
+      "rent": 86600,
+      "room_id": "000006106",
+      "room_name": "6号棟106号室",
+      "total": 90870,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
     },
     "20_216_0:030019401": {
       "access": [
@@ -106,6 +104,47 @@
       "total": 101500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226060302"
     },
+    "20_225_0:229020702": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 33.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 7,
+      "floor_all": 14,
+      "group": "東京23区:119",
+      "key": "20_225_0:229020702",
+      "layout": "1DK",
+      "rent": 77100,
+      "room_id": "229020702",
+      "room_name": "2-29-2号棟702号室",
+      "total": 81300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=229020702"
+    },
+    "20_566_0:000040304": {
+      "access": [
+        "東武大師線「大師前」駅 徒歩5～8分",
+        "日暮里舎人ライナー「西新井大師西」駅 徒歩17～18分",
+        "東武伊勢崎線「西新井」駅 徒歩13～15分"
+      ],
+      "area": 50.0,
+      "commonfee": 5300,
+      "danchi_id": "20_566_0",
+      "danchi_name": "フレール西新井第一",
+      "floor": 3,
+      "floor_all": 8,
+      "group": "東京23区:121",
+      "key": "20_566_0:000040304",
+      "layout": "1LDK",
+      "rent": 101600,
+      "room_id": "000040304",
+      "room_name": "4号棟304号室",
+      "total": 106900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5660_room.html?JKSS=000040304"
+    },
     "20_640_0:000040302": {
       "access": [
         "JR常磐線「金町」駅 徒歩9～11分",
@@ -125,26 +164,6 @@
       "room_name": "4号棟302号室",
       "total": 143390,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6400_room.html?JKSS=000040302"
-    },
-    "20_698_0:000210211": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス12分 徒歩1～2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩19～21分"
-      ],
-      "area": 57.0,
-      "commonfee": 7800,
-      "danchi_id": "20_698_0",
-      "danchi_name": "ハートアイランド新田三番街",
-      "floor": 2,
-      "floor_all": 14,
-      "group": "東京23区:121",
-      "key": "20_698_0:000210211",
-      "layout": "1LDK",
-      "rent": 119400,
-      "room_id": "000210211",
-      "room_name": "21号棟211号室",
-      "total": 127200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000210211"
     },
     "20_700_0:000010502": {
       "access": [

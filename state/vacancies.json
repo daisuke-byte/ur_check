@@ -24,26 +24,6 @@
       "total": 107500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000017302"
     },
-    "20_225_0:233050711": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 7,
-      "floor_all": 12,
-      "group": "東京23区:119",
-      "key": "20_225_0:233050711",
-      "layout": "2DK",
-      "rent": 98400,
-      "room_id": "233050711",
-      "room_name": "2-33-5号棟711号室",
-      "total": 102600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233050711"
-    },
     "20_295_0:000010336": {
       "access": [
         "JR常磐線「金町」駅 徒歩10～12分",
@@ -64,6 +44,27 @@
       "room_name": "1号棟336号室",
       "total": 106700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2950_room.html?JKSS=000010336"
+    },
+    "20_448_1:000140603": {
+      "access": [
+        "JR常磐線「亀有」駅 徒歩13～17分",
+        "JR常磐線「亀有」駅バス5分 徒歩2～4分",
+        "京成本線「青砥」駅 徒歩20～22分"
+      ],
+      "area": 52.0,
+      "commonfee": 6600,
+      "danchi_id": "20_448_1",
+      "danchi_name": "すまいる亀有",
+      "floor": 6,
+      "floor_all": 6,
+      "group": "東京23区:122",
+      "key": "20_448_1:000140603",
+      "layout": "2DK",
+      "rent": 120200,
+      "room_id": "000140603",
+      "room_name": "14号棟603号室",
+      "total": 126800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000140603"
     },
     "20_476_0:000190310": {
       "access": [
@@ -104,27 +105,6 @@
       "room_name": "3号棟310号室",
       "total": 140200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5020_room.html?JKSS=000030310"
-    },
-    "20_590_0:000030504": {
-      "access": [
-        "都営新宿線「大島」駅 徒歩3～7分",
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩15～18分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩1～5分"
-      ],
-      "area": 63.0,
-      "commonfee": 5500,
-      "danchi_id": "20_590_0",
-      "danchi_name": "シティコート大島",
-      "floor": 5,
-      "floor_all": 10,
-      "group": "東京23区:108",
-      "key": "20_590_0:000030504",
-      "layout": "2LDK",
-      "rent": 188000,
-      "room_id": "000030504",
-      "room_name": "3号棟504号室",
-      "total": 193500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5900_room.html?JKSS=000030504"
     },
     "20_640_0:000040302": {
       "access": [

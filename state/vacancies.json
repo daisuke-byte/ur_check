@@ -24,6 +24,27 @@
       "total": 107500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000017302"
     },
+    "20_234_0:708011005": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 31.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 10,
+      "floor_all": 11,
+      "group": "東京23区:112",
+      "key": "20_234_0:708011005",
+      "layout": "1DK",
+      "rent": 79600,
+      "room_id": "708011005",
+      "room_name": "7-8-1号棟1005号室",
+      "total": 83200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=708011005"
+    },
     "20_295_0:000010336": {
       "access": [
         "JR常磐線「金町」駅 徒歩10～12分",
@@ -44,27 +65,6 @@
       "room_name": "1号棟336号室",
       "total": 106700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2950_room.html?JKSS=000010336"
-    },
-    "20_448_1:000140603": {
-      "access": [
-        "JR常磐線「亀有」駅 徒歩13～17分",
-        "JR常磐線「亀有」駅バス5分 徒歩2～4分",
-        "京成本線「青砥」駅 徒歩20～22分"
-      ],
-      "area": 52.0,
-      "commonfee": 6600,
-      "danchi_id": "20_448_1",
-      "danchi_name": "すまいる亀有",
-      "floor": 6,
-      "floor_all": 6,
-      "group": "東京23区:122",
-      "key": "20_448_1:000140603",
-      "layout": "2DK",
-      "rent": 120200,
-      "room_id": "000140603",
-      "room_name": "14号棟603号室",
-      "total": 126800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000140603"
     },
     "20_476_0:000190310": {
       "access": [
@@ -125,26 +125,6 @@
       "room_name": "4号棟302号室",
       "total": 143390,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6400_room.html?JKSS=000040302"
-    },
-    "20_671_0:000120704": {
-      "access": [
-        "京王線「芦花公園」駅 徒歩5～8分",
-        "京王線「千歳烏山」駅 徒歩6～9分"
-      ],
-      "area": 33.0,
-      "commonfee": 6300,
-      "danchi_id": "20_671_0",
-      "danchi_name": "芦花公園",
-      "floor": 7,
-      "floor_all": 14,
-      "group": "東京23区:112",
-      "key": "20_671_0:000120704",
-      "layout": "1DK",
-      "rent": 120800,
-      "room_id": "000120704",
-      "room_name": "12号棟704号室",
-      "total": 127100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000120704"
     }
   }
 }

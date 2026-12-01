@@ -26,26 +26,6 @@
       "total": 86000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000024310"
     },
-    "20_166_0:000030201": {
-      "access": [
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩7～9分",
-        "JR総武線・東京メトロ半蔵門線「錦糸町」駅 徒歩12～14分"
-      ],
-      "area": 55.0,
-      "commonfee": 4600,
-      "danchi_id": "20_166_0",
-      "danchi_name": "亀戸二丁目",
-      "floor": 2,
-      "floor_all": 11,
-      "group": "東京23区:108",
-      "key": "20_166_0:000030201",
-      "layout": "2LDK",
-      "rent": 125200,
-      "room_id": "000030201",
-      "room_name": "3号棟201号室",
-      "total": 129800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1660_room.html?JKSS=000030201"
-    },
     "20_216_0:027003503": {
       "access": [
         "日暮里舎人ライナー「西新井大師西」駅 徒歩2～6分",

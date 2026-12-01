@@ -26,27 +26,6 @@
       "total": 86000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000024310"
     },
-    "20_178_0:000070918": {
-      "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
-      ],
-      "area": 50.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 9,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070918",
-      "layout": "2LDK",
-      "rent": 101400,
-      "room_id": "000070918",
-      "room_name": "7号棟918号室",
-      "total": 105300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070918"
-    },
     "20_216_0:027003503": {
       "access": [
         "日暮里舎人ライナー「西新井大師西」駅 徒歩2～6分",
@@ -66,6 +45,27 @@
       "room_name": "27-3号棟503号室",
       "total": 77200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2160_room.html?JKSS=027003503"
+    },
+    "20_455_0:309012303": {
+      "access": [
+        "都営大江戸線「光が丘」駅 徒歩2～3分",
+        "東京メトロ有楽町線「地下鉄成増」駅バス9～10分 徒歩3～4分",
+        "東武東上線「成増」駅バス10～11分 徒歩3～4分"
+      ],
+      "area": 63.0,
+      "commonfee": 6700,
+      "danchi_id": "20_455_0",
+      "danchi_name": "光が丘パークタウン 大通り中央",
+      "floor": 23,
+      "floor_all": 25,
+      "group": "東京23区:120",
+      "key": "20_455_0:309012303",
+      "layout": "2LDK",
+      "rent": 173600,
+      "room_id": "309012303",
+      "room_name": "3-9-1号棟2303号室",
+      "total": 180300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4550_room.html?JKSS=309012303"
     },
     "20_476_0:000190310": {
       "access": [
@@ -107,27 +107,6 @@
       "total": 140200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5020_room.html?JKSS=000030310"
     },
-    "20_596_0:000211003": {
-      "access": [
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩6～7分",
-        "都営新宿線「西大島」駅 徒歩17分",
-        "JR総武線・東京メトロ半蔵門線「錦糸町」駅 徒歩9～10分"
-      ],
-      "area": 39.0,
-      "commonfee": 5400,
-      "danchi_id": "20_596_0",
-      "danchi_name": "アーバンライフ亀戸",
-      "floor": 10,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_596_0:000211003",
-      "layout": "1K",
-      "rent": 131600,
-      "room_id": "000211003",
-      "room_name": "21号棟1003号室",
-      "total": 137000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5960_room.html?JKSS=000211003"
-    },
     "20_640_0:000040302": {
       "access": [
         "JR常磐線「金町」駅 徒歩9～11分",
@@ -168,27 +147,6 @@
       "room_name": "604号室",
       "total": 154600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6610_room.html?JKSS=000000604"
-    },
-    "20_680_1:000040302": {
-      "access": [
-        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩4～5分",
-        "東武東上線「下赤塚」駅 徒歩7～8分",
-        "都営大江戸線「光が丘」駅 徒歩23～25分"
-      ],
-      "area": 55.0,
-      "commonfee": 9800,
-      "danchi_id": "20_680_1",
-      "danchi_name": "光が丘パークタウン ゆりの木通り３３番街",
-      "floor": 3,
-      "floor_all": 5,
-      "group": "東京23区:119",
-      "key": "20_680_1:000040302",
-      "layout": "1LDK",
-      "rent": 160100,
-      "room_id": "000040302",
-      "room_name": "4号棟302号室",
-      "total": 169900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6801_room.html?JKSS=000040302"
     },
     "20_705_0:000030412": {
       "access": [

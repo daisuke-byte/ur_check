@@ -5,6 +5,151 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_117_0:000064102": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
+        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+      ],
+      "area": 37.0,
+      "commonfee": 4500,
+      "danchi_id": "20_117_0",
+      "danchi_name": "花畑",
+      "floor": 1,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_117_0:000064102",
+      "layout": "2DK",
+      "rent": 58200,
+      "room_id": "000064102",
+      "room_name": "64号棟102号室",
+      "total": 62700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000064102"
+    },
+    "20_164_0:000030927": {
+      "access": [
+        "JR常磐線「北千住」駅 徒歩5～7分",
+        "東武伊勢崎線「北千住」駅 徒歩5～7分",
+        "つくばエクスプレス「北千住」駅 徒歩5～7分"
+      ],
+      "area": 43.0,
+      "commonfee": 4200,
+      "danchi_id": "20_164_0",
+      "danchi_name": "日の出町",
+      "floor": 9,
+      "floor_all": 11,
+      "group": "東京23区:121",
+      "key": "20_164_0:000030927",
+      "layout": "1LDK",
+      "rent": 114600,
+      "room_id": "000030927",
+      "room_name": "3号棟927号室",
+      "total": 118800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000030927"
+    },
+    "20_232_0:000051211": {
+      "access": [
+        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
+        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
+      ],
+      "area": 48.0,
+      "commonfee": 3300,
+      "danchi_id": "20_232_0",
+      "danchi_name": "豊島五丁目",
+      "floor": 12,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_232_0:000051211",
+      "layout": "1LDK",
+      "rent": 93100,
+      "room_id": "000051211",
+      "room_name": "5号棟1211号室",
+      "total": 96400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000051211"
+    },
+    "20_234_0:701010309": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 45.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 3,
+      "floor_all": 13,
+      "group": "東京23区:112",
+      "key": "20_234_0:701010309",
+      "layout": "2DK",
+      "rent": 113200,
+      "room_id": "701010309",
+      "room_name": "7-1-1号棟309号室",
+      "total": 116800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=701010309"
+    },
+    "20_234_0:708020448": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 45.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 4,
+      "floor_all": 14,
+      "group": "東京23区:112",
+      "key": "20_234_0:708020448",
+      "layout": "2DK",
+      "rent": 111400,
+      "room_id": "708020448",
+      "room_name": "7-8-2号棟448号室",
+      "total": 115000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=708020448"
+    },
+    "20_277_0:000030107": {
+      "access": [
+        "都営新宿線「篠崎」駅 徒歩17～19分",
+        "都営新宿線「篠崎」駅バス5分 徒歩2～3分",
+        "JR総武線「小岩」駅バス24分 徒歩2～3分"
+      ],
+      "area": 48.0,
+      "commonfee": 4900,
+      "danchi_id": "20_277_0",
+      "danchi_name": "エステート篠崎（下篠崎町）",
+      "floor": 1,
+      "floor_all": 9,
+      "group": "東京23区:123",
+      "key": "20_277_0:000030107",
+      "layout": "2DK",
+      "rent": 83800,
+      "room_id": "000030107",
+      "room_name": "3号棟107号室",
+      "total": 88700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2770_room.html?JKSS=000030107"
+    },
+    "20_448_1:000120703": {
+      "access": [
+        "JR常磐線「亀有」駅 徒歩13～17分",
+        "JR常磐線「亀有」駅バス5分 徒歩2～4分",
+        "京成本線「青砥」駅 徒歩20～22分"
+      ],
+      "area": 66.0,
+      "commonfee": 6600,
+      "danchi_id": "20_448_1",
+      "danchi_name": "すまいる亀有",
+      "floor": 7,
+      "floor_all": 14,
+      "group": "東京23区:122",
+      "key": "20_448_1:000120703",
+      "layout": "3LDK",
+      "rent": 137800,
+      "room_id": "000120703",
+      "room_name": "12号棟703号室",
+      "total": 144400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000120703"
+    },
     "20_502_0:000030310": {
       "access": [
         "JR総武線快速「新小岩」駅 徒歩9～11分",
@@ -24,6 +169,48 @@
       "room_name": "3号棟310号室",
       "total": 140200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5020_room.html?JKSS=000030310"
+    },
+    "20_624_0:000010604": {
+      "access": [
+        "JR常磐線快速「南千住」駅 徒歩7～8分",
+        "東京メトロ日比谷線「南千住」駅 徒歩7～8分",
+        "つくばエクスプレス「南千住」駅 徒歩7～9分"
+      ],
+      "area": 79.0,
+      "commonfee": 4950,
+      "danchi_id": "20_624_0",
+      "danchi_name": "リバーハープタワー南千住",
+      "floor": 6,
+      "floor_all": 9,
+      "group": "東京23区:118",
+      "key": "20_624_0:000010604",
+      "layout": "3LDK",
+      "rent": 194300,
+      "room_id": "000010604",
+      "room_name": "1号棟604号室",
+      "total": 199250,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6240_room.html?JKSS=000010604"
+    },
+    "20_646_0:000001213": {
+      "access": [
+        "JR京葉線「潮見」駅 徒歩2分",
+        "東京メトロ東西線「東陽町」駅バス11分 徒歩2分",
+        "東京メトロ有楽町線「辰巳」駅 徒歩24分"
+      ],
+      "area": 67.0,
+      "commonfee": 6800,
+      "danchi_id": "20_646_0",
+      "danchi_name": "潮見駅前プラザ二番街",
+      "floor": 12,
+      "floor_all": 14,
+      "group": "東京23区:108",
+      "key": "20_646_0:000001213",
+      "layout": "2LDK",
+      "rent": 188100,
+      "room_id": "000001213",
+      "room_name": "1213号室",
+      "total": 194900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6460_room.html?JKSS=000001213"
     },
     "20_661_0:000000604": {
       "access": [

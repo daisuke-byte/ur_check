@@ -27,6 +27,7 @@
 1LDK ／ 54㎡ ／ 26階（28階建）
 ¥164,300 + ¥7,100 = ¥171,400
 🚉 JR京葉線「新浦安」駅 徒歩22～26分 又はバス7～10分 徒歩1～4分
+🕘 神谷町まで 約45分（乗換1回） ／ 大森まで 約50分（乗換1回）
 ──────────────
 埋まった空室（1件）: 浦安マリナイースト２１海園の街　5号棟204号室
 ```
@@ -81,6 +82,23 @@ workflow 内の schedule は予備として残しています（同時に動い�
 
 トークンを作り直したときは、cron-job.org の Authorization も更新してください。
 
+### 5. （任意）神谷町・大森までの通勤時間を載せる
+
+通知に「🕘 神谷町まで 約45分（乗換1回） ／ 大森まで 約50分（乗換1回）」の行を足します。
+所要時間は NAVITIME のAPI（RapidAPI の「NAVITIME Route(totalnavi)」）で、次の平日の朝8時に団地を出る想定で調べます。
+
+1. https://rapidapi.com でアカウントを作り、「NAVITIME Route(totalnavi)」を検索して無料（Basic）プランに Subscribe する
+2. そのAPIのページに出る `X-RapidAPI-Key` を、GitHub の Secrets に **`RAPIDAPI_KEY`** という名前で登録する（Slack の Webhook と同じ画面）
+
+キーを登録しなければこの行が出ないだけで、空室の通知はこれまでどおり届きます。
+APIのエラーや回数制限に当たったときも、その回は通勤時間の行を省いて通知します。
+
+- 団地の位置は、団地の住所を国土地理院の住所検索で緯度経度にして `state/vacancies.json` の `geocode` に保存しています
+- NAVITIME の利用規約で経路の結果を保存できないため、所要時間は通知を送るときに毎回調べ、保存しません
+- 調べるのは通知に載る団地だけで、1回の実行で最大20団地です（`config.yaml` の `commute.max_danchi_per_run`）
+- RapidAPI 版の NAVITIME はバスの経路に対応していないため、バス便の団地は徒歩＋電車で計算されます
+- 行き先は `config.yaml` の `commute.destinations` で変えられます
+
 ## 条件や団地を変える
 
 `config.yaml` を編集してcommitします。
@@ -130,6 +148,7 @@ pytest
 src/fetch.py                 URのAPIから団地ごとに空室を取得（リトライ・ページ送り）
 src/filter.py                config.yaml の条件で絞り込み
 src/diff.py                  前回との差分（新着／埋まった）
+src/commute.py               通勤時間（国土地理院で団地の位置、NAVITIME で経路）
 src/notify.py                Slack の Block Kit メッセージの作成と送信
 src/main.py                  全体の流れ・--dry-run
 config.yaml                  監視する団地と条件

@@ -214,3 +214,25 @@ def test_first_run_with_area_sends_one_combined_list():
     assert len(msgs) == 1
     assert "新浦安・東京23区の現在の空室 2件" in message_text(msgs[0])
     assert state["initialized_areas"] == ["東京23区"]
+
+
+class FakeCommuter:
+    """通知する部屋に固定の通勤時間を付ける。"""
+
+    def __init__(self):
+        self.geocode_cache = {"30_512_0": {"place": "千葉県浦安市明海4-2", "lat": 35.6, "lon": 139.9}, "old": {}}
+        self.seen = []
+
+    def annotate(self, rooms):
+        self.seen += [r.get("place") for r in rooms]
+        return [{**r, "commute": [{"name": "神谷町", "minutes": 38, "transfers": 1}]} for r in rooms]
+
+
+def test_commute_is_shown_but_not_saved():
+    config = {**CONFIG, "danchi": [{**CONFIG["danchi"][0], "place": "千葉県浦安市明海4-2"}, CONFIG["danchi"][1]]}
+    commuter = FakeCommuter()
+    state, msgs = main.run(config, {}, session=session_with([api_room("A1")], []), sleep=no_sleep, commuter=commuter)
+    assert "神谷町まで 約38分（乗換1回）" in message_text(msgs[0])
+    assert commuter.seen == ["千葉県浦安市明海4-2"]
+    assert "commute" not in main.dump_state(state)  # NAVITIME の結果は保存しない
+    assert state["geocode"] == {"30_512_0": {"place": "千葉県浦安市明海4-2", "lat": 35.6, "lon": 139.9}}

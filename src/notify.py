@@ -51,6 +51,21 @@ def _room_title(room: dict) -> str:
     return _esc(f"{room['danchi_name']}　{room['room_name']}")
 
 
+def _fmt_commute(commute: list[dict] | None) -> str | None:
+    """[{"name": "神谷町", "minutes": 38, "transfers": 1}, ...] → '🕘 神谷町まで 約38分（乗換1回）／ ...'"""
+    parts = []
+    for c in commute or []:
+        if c.get("minutes") is None:
+            parts.append(f"{_esc(c['name'])}まで 不明")
+        else:
+            transfers = c.get("transfers") or 0
+            how = "乗換なし" if transfers == 0 else f"乗換{transfers}回"
+            parts.append(f"{_esc(c['name'])}まで 約{c['minutes']}分（{how}）")
+    if not parts or all(c.get("minutes") is None for c in commute or []):
+        return None
+    return "🕘 " + " ／ ".join(parts)
+
+
 def room_block(room: dict, icon: str) -> dict:
     # リンクは右の「部屋を見る」ボタンに任せ、部屋名は普通の太字にする
     title = _room_title(room)
@@ -60,6 +75,9 @@ def room_block(room: dict, icon: str) -> dict:
         f"{yen(room.get('rent'))} + {yen(room.get('commonfee'))} = *{yen(room.get('total'))}*",
     ]
     lines += [f"🚉 {a}" for a in room.get("access") or []]
+    commute_line = _fmt_commute(room.get("commute"))
+    if commute_line:
+        lines.append(commute_line)
     block: dict = {"type": "section", "text": {"type": "mrkdwn", "text": _truncate("\n".join(lines))}}
     if room.get("url"):
         block["accessory"] = {
@@ -120,7 +138,8 @@ def build_vacancy_message(
             "elements": [
                 {
                     "type": "mrkdwn",
-                    "text": f"条件: {_filters_summary(filters)}　|　{now.astimezone(JST):%Y-%m-%d %H:%M} 時点",
+                    "text": f"条件: {_filters_summary(filters)}　|　{now.astimezone(JST):%Y-%m-%d %H:%M} 時点"
+                    + ("\n🕘 通勤時間: NAVITIME で平日朝の出発を想定（目安）" if any(r.get("commute") for r in rooms) else ""),
                 }
             ],
         },

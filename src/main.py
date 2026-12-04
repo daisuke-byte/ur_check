@@ -16,7 +16,7 @@ from typing import Callable
 
 import yaml
 
-from . import diff, fetch, filter, notify
+from . import commute, diff, fetch, filter, notify
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CONFIG = ROOT / "config.yaml"
@@ -79,6 +79,7 @@ def run(
     *,
     session=None,
     sleep: Callable[[float], None] = time.sleep,
+    commuter: commute.Commuter | None = None,
 ) -> tuple[dict, list[dict]]:
     """1回分の監視。新しい state と、送るメッセージのリストを返す（送信はしない）。"""
     req = config["request"]
@@ -90,6 +91,14 @@ def run(
         sleep=sleep,
     )
     session = session or fetch.make_session()
+    if commuter is None:
+        commuter = commute.Commuter(
+            config.get("commute") or {},
+            api_key=os.environ.get("RAPIDAPI_KEY", "").strip() or None,
+            geocode_cache=state.get("geocode"),
+            session=session,
+            sleep=sleep,
+        )
 
     previous: dict[str, dict] = state.get("vacancies", {})
     failures: dict[str, dict] = dict(state.get("failures", {}))
@@ -151,7 +160,13 @@ def run(
             for d in found:
                 if d["id"] in names:  # 既に config 側や別の区で取得済み
                     continue
-                danchi = {"id": d["id"], "name": d["name"], "access": d["access"], "group": group}
+                danchi = {
+                    "id": d["id"],
+                    "name": d["name"],
+                    "access": d["access"],
+                    "group": group,
+                    "place": d.get("place"),
+                }
                 if d["room_count"] > 0:
                     with_rooms += 1
                     fetch_danchi(danchi)
@@ -165,6 +180,10 @@ def run(
     current = diff.merge_current(previous, fetched)
     messages: list[dict] = []
     common = dict(filters=config["filters"], danchi_order=danchi_order)
+
+    def vacancy_message(rooms: list[dict], **kw) -> dict:
+        # 通知に載せる部屋（の写し）にだけ通勤時間を付ける。state には保存しない
+        return notify.build_vacancy_message(commuter.annotate(rooms), **kw, **common)
 
     def area_of(room: dict) -> str | None:
         group = room.get("group")
@@ -183,7 +202,7 @@ def run(
         # 初回なのに1件も取れなかったときは「現在0件」と誤って伝えないよう、初回扱いを次回に持ち越す
         if not all(rooms is None for rooms in fetched.values()) and fetched:
             messages.append(
-                notify.build_vacancy_message(list(current.values()), initial=True, area_name=config["area_name"], **common)
+                vacancy_message(list(current.values()), initial=True, area_name=config["area_name"])
             )
             initialized = True
             initialized_areas.update(starting_areas)
@@ -193,10 +212,10 @@ def run(
         gone = [r for r in d.gone if area_of(r) not in starting_areas]
         # 埋まった空室だけのときは通知しない
         if new:
-            messages.append(notify.build_vacancy_message(new, gone=gone, area_name=config["area_name"], **common))
+            messages.append(vacancy_message(new, gone=gone, area_name=config["area_name"]))
         for name in starting_areas:
             rooms = [r for r in current.values() if area_of(r) == name]
-            messages.append(notify.build_vacancy_message(rooms, initial=True, area_name=name, **common))
+            messages.append(vacancy_message(rooms, initial=True, area_name=name))
             initialized_areas.add(name)
     # 設定から外したエリアは忘れる（また追加したら現在の一覧から送り直す）
     initialized_areas &= set(area_groups)
@@ -216,6 +235,10 @@ def run(
     new_state = {"initialized": initialized, "vacancies": current, "failures": failures}
     if area_groups:
         new_state["initialized_areas"] = sorted(initialized_areas)
+    # 団地の位置（国土地理院の住所検索の結果）。監視中の団地のぶんだけ残す
+    geocode = {k: v for k, v in commuter.geocode_cache.items() if k in names}
+    if geocode:
+        new_state["geocode"] = geocode
     return new_state, messages
 
 

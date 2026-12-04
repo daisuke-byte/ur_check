@@ -12,6 +12,8 @@ from typing import Any, Callable
 
 import requests
 
+from .commute import PREFECTURES, clean_place
+
 API_URL = "https://chintai.r6.ur-net.go.jp/chintai/api/bukken/detail/detail_bukken_room/"
 SEARCH_URL = "https://chintai.r6.ur-net.go.jp/chintai/api/bukken/result/bukken_result/"
 SITE_BASE = "https://www.ur-net.go.jp"
@@ -102,7 +104,7 @@ def search_area(
 ) -> list[dict]:
     """市区町村（skcs）内の全団地を返す（空室0件の団地も含む）。
 
-    返す団地: {"id", "name", "access", "room_count"}
+    返す団地: {"id", "name", "access", "room_count", "place"}（place は都道府県から始まる住所。不明なら None）
     """
     found: dict[str, dict] = {}
     for page in range(MAX_PAGES):
@@ -147,12 +149,21 @@ def search_area(
                 "name": b.get("danchiNm") or danchi_id,
                 "access": parse_traffic(b.get("traffic")),
                 "room_count": room_count,
+                "place": _full_place(tdfk, b.get("place")),
             }
         if len(found) >= total:
             break
     else:
         raise FetchError(f"団地一覧のページ数が上限({MAX_PAGES})を超えました")
     return list(found.values())
+
+
+def _full_place(tdfk: str, place: Any) -> str | None:
+    """UR の住所（'浦安市明海4-2望海の街'）に都道府県を付けて番地までにする（'千葉県浦安市明海4-2'）。"""
+    cleaned = clean_place(place if isinstance(place, str) else None)
+    if not cleaned:
+        return None
+    return PREFECTURES.get(str(tdfk), "") + cleaned
 
 
 def normalize_room(raw: dict, danchi: dict) -> dict:
@@ -178,6 +189,8 @@ def normalize_room(raw: dict, danchi: dict) -> dict:
         "url": SITE_BASE + link if link.startswith("/") else link,
         "access": list(danchi.get("access") or []),
     }
+    if danchi.get("place"):
+        room["place"] = danchi["place"]  # 通勤時間を調べるための住所
     if danchi.get("group"):
         # search_areas で見つけた団地は「どの区の検索で見つけたか」を持つ（検索失敗時に前回を残すため）
         room["group"] = danchi["group"]

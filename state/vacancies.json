@@ -49,28 +49,6 @@
       "total": 116800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=701010309"
     },
-    "20_234_0:708020448": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
-        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
-        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
-      ],
-      "area": 45.0,
-      "commonfee": 3600,
-      "danchi_id": "20_234_0",
-      "danchi_name": "希望ヶ丘",
-      "floor": 4,
-      "floor_all": 14,
-      "group": "東京23区:112",
-      "key": "20_234_0:708020448",
-      "layout": "2DK",
-      "place": "東京都世田谷区船橋6",
-      "rent": 111400,
-      "room_id": "708020448",
-      "room_name": "7-8-2号棟448号室",
-      "total": 115000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=708020448"
-    },
     "20_443_0:000000107": {
       "access": [
         "東急多摩川線「矢口渡」駅 徒歩12分",
@@ -92,26 +70,6 @@
       "room_name": "107号室",
       "total": 135000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4430_room.html?JKSS=000000107"
-    },
-    "20_464_0:000000207": {
-      "access": [
-        "東急池上線「池上」駅 徒歩6分"
-      ],
-      "area": 46.0,
-      "commonfee": 6700,
-      "danchi_id": "20_464_0",
-      "danchi_name": "エステート池上",
-      "floor": 2,
-      "floor_all": 6,
-      "group": "東京23区:111",
-      "key": "20_464_0:000000207",
-      "layout": "1LDK",
-      "place": "東京都大田区池上8-5-8",
-      "rent": 149100,
-      "room_id": "000000207",
-      "room_name": "207号室",
-      "total": 155800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4640_room.html?JKSS=000000207"
     },
     "20_578_0:000C00502": {
       "access": [
@@ -176,27 +134,6 @@
       "room_name": "3号棟208号室",
       "total": 134200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7000_room.html?JKSS=000030208"
-    },
-    "20_708_0:000002508": {
-      "access": [
-        "東武伊勢崎線・東武亀戸線「曳舟」駅 徒歩3分",
-        "京成押上線「京成曳舟」駅 徒歩3分"
-      ],
-      "area": 51.0,
-      "commonfee": 5900,
-      "danchi_id": "20_708_0",
-      "danchi_name": "イーストコア曳舟二番館",
-      "floor": 25,
-      "floor_all": 41,
-      "group": "東京23区:107",
-      "key": "20_708_0:000002508",
-      "layout": "1K",
-      "place": "東京都墨田区京島1-1-2",
-      "rent": 190400,
-      "room_id": "000002508",
-      "room_name": "2508号室",
-      "total": 196300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7080_room.html?JKSS=000002508"
     }
   }
 }

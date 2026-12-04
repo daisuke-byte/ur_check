@@ -236,3 +236,16 @@ def test_commute_is_shown_but_not_saved():
     assert commuter.seen == ["千葉県浦安市明海4-2"]
     assert "commute" not in main.dump_state(state)  # NAVITIME の結果は保存しない
     assert state["geocode"] == {"30_512_0": {"place": "千葉県浦安市明海4-2", "lat": 35.6, "lon": 139.9}}
+
+
+def test_test_message_picks_one_room_per_danchi():
+    current = {
+        "a:1": {"key": "a:1", "danchi_id": "a", "danchi_name": "A", "room_name": "1", "total": 1, "url": "u"},
+        "a:2": {"key": "a:2", "danchi_id": "a", "danchi_name": "A", "room_name": "2", "total": 1, "url": "u"},
+        "b:1": {"key": "b:1", "danchi_id": "b", "danchi_name": "B", "room_name": "1", "total": 1, "url": "u"},
+    }
+    payload = main.build_test_message(CONFIG, current, FakeCommuter())
+    text = message_text(payload)
+    assert "🧪 テスト送信" in payload["blocks"][0]["text"]["text"]
+    assert text.count("部屋を見る") == 2
+    assert "神谷町まで 約38分" in text

@@ -242,10 +242,60 @@ def run(
     return new_state, messages
 
 
+def build_test_message(config: dict, current: dict, commuter: commute.Commuter, *, count: int = 3) -> dict:
+    """見た目確認用：今の空室から団地が重ならないように数件選んだ「新着」通知（🧪付き）。"""
+    picked: list[dict] = []
+    seen: set[str] = set()
+    for room in sorted(current.values(), key=lambda r: (r.get("place") is None, r["key"])):
+        if room["danchi_id"] not in seen:
+            picked.append(room)
+            seen.add(room["danchi_id"])
+        if len(picked) >= count:
+            break
+    payload = notify.build_vacancy_message(
+        commuter.annotate(picked),
+        area_name=config["area_name"],
+        filters=config["filters"],
+        danchi_order=[],
+    )
+    payload["text"] = "🧪 テスト送信: " + payload["text"]
+    header = payload["blocks"][0]["text"]
+    header["text"] = "🧪 テスト送信（実際の新着ではありません）"
+    return payload
+
+
+def send_test_message(config: dict, state: dict, webhook: str, *, dry_run: bool = False) -> int:
+    session = fetch.make_session()
+    commuter = commute.Commuter(
+        config.get("commute") or {},
+        api_key=os.environ.get("RAPIDAPI_KEY", "").strip() or None,
+        geocode_cache=state.get("geocode"),
+        session=session,
+    )
+    # 今の空室を取り直す（住所つき）。差分の通知はせず、state も保存しない
+    new_state, _ = run(config, state, session=session, commuter=commuter)
+    payload = build_test_message(config, new_state["vacancies"], commuter)
+    if dry_run:
+        print(notify.render_text(payload))
+        return 0
+    try:
+        notify.post(webhook, payload)
+    except notify.NotifyError as e:
+        print(f"[error] {e}", file=sys.stderr)
+        return 1
+    print("[info] テスト通知を送りました", file=sys.stderr)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="UR賃貸の空室を監視して Slack に通知する")
     parser.add_argument("--dry-run", action="store_true", help="Slackに送らず内容を表示する（stateも保存しない）")
     parser.add_argument("--json", action="store_true", help="dry-run時に Block Kit の JSON も表示する")
+    parser.add_argument(
+        "--test-message",
+        action="store_true",
+        help="今の空室から数件を選んで、見た目確認用のテスト通知を Slack に送る（state は変えない）",
+    )
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--state", type=Path, default=DEFAULT_STATE)
     args = parser.parse_args(argv)
@@ -257,6 +307,9 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run and not webhook:
         print("SLACK_WEBHOOK_URL が設定されていません（試すだけなら --dry-run を付けてください）", file=sys.stderr)
         return 2
+
+    if args.test_message:
+        return send_test_message(config, state, webhook, dry_run=args.dry_run)
 
     new_state, messages = run(config, state)
 

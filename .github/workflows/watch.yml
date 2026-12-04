@@ -5,6 +5,11 @@ on:
     # 毎時0分は GitHub が混み合って実行が間引かれやすいので、少しずらしている
     - cron: "17 * * * *" # 1時間おき（UTC）
   workflow_dispatch:
+    inputs:
+      test_message:
+        description: "見た目確認用のテスト通知を送る（空室の記録は変えない）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,7 +38,12 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
-        run: python -m src.main
+        run: |
+          if [ "${{ inputs.test_message }}" = "true" ]; then
+            python -m src.main --test-message
+          else
+            python -m src.main
+          fi
 
       - name: Commit state if changed
         run: |

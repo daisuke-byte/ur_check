@@ -1,11 +1,5 @@
 {
-  "failures": {
-    "search:東京23区:118": {
-      "count": 1,
-      "last_error": "4回試しても取得できませんでした: HTTPSConnectionPool(host='chintai.r6.ur-net.go.jp', port=443): Read timed out. (read timeout=20.0)",
-      "notified": false
-    }
-  },
+  "failures": {},
   "geocode": {
     "20_232_0": {
       "lat": 35.766525,

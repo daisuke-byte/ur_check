@@ -95,28 +95,6 @@
       "total": 116800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=701010309"
     },
-    "20_294_0:000000826": {
-      "access": [
-        "東京メトロ東西線「南砂町」駅 徒歩17分",
-        "都営新宿線「大島」駅バス7分 徒歩4分",
-        "JR総武線・東武亀戸線「亀戸」駅バス13分 徒歩4分"
-      ],
-      "area": 50.0,
-      "commonfee": 3000,
-      "danchi_id": "20_294_0",
-      "danchi_name": "北砂七丁目",
-      "floor": 8,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_294_0:000000826",
-      "layout": "2DK",
-      "place": "東京都江東区北砂7-7-1",
-      "rent": 103700,
-      "room_id": "000000826",
-      "room_name": "826号室",
-      "total": 106700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2940_room.html?JKSS=000000826"
-    },
     "20_334_0:000020301": {
       "access": [
         "JR常磐線「北千住」駅バス5分 徒歩5～6分",
@@ -139,26 +117,6 @@
       "total": 121700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3340_room.html?JKSS=000020301"
     },
-    "20_401_0:000001310": {
-      "access": [
-        "JR埼京線「北赤羽」駅 徒歩5分"
-      ],
-      "area": 58.0,
-      "commonfee": 4600,
-      "danchi_id": "20_401_0",
-      "danchi_name": "赤羽北二丁目ハイツ",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_401_0:000001310",
-      "layout": "3DK",
-      "place": "東京都北区赤羽北2-22-10",
-      "rent": 137800,
-      "room_id": "000001310",
-      "room_name": "1310号室",
-      "total": 142400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4010_room.html?JKSS=000001310"
-    },
     "20_680_1:000040302": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩4～5分",
@@ -180,27 +138,6 @@
       "room_name": "4号棟302号室",
       "total": 169900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6801_room.html?JKSS=000040302"
-    },
-    "20_700_0:000030208": {
-      "access": [
-        "JR常磐線「綾瀬」駅 徒歩12～16分",
-        "東京メトロ千代田線「綾瀬」駅 徒歩12～16分"
-      ],
-      "area": 55.0,
-      "commonfee": 5500,
-      "danchi_id": "20_700_0",
-      "danchi_name": "パークタウン東綾瀬",
-      "floor": 2,
-      "floor_all": 10,
-      "group": "東京23区:121",
-      "key": "20_700_0:000030208",
-      "layout": "2DK",
-      "place": "東京都足立区東綾瀬2-5",
-      "rent": 128700,
-      "room_id": "000030208",
-      "room_name": "3号棟208号室",
-      "total": 134200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7000_room.html?JKSS=000030208"
     }
   }
 }

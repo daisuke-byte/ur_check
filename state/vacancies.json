@@ -75,6 +75,11 @@
       "lat": 35.768723,
       "lon": 139.831223,
       "place": "東京都足立区東綾瀬2-5"
+    },
+    "30_583_0": {
+      "lat": 35.639889,
+      "lon": 139.919601,
+      "place": "千葉県浦安市明海3-2"
     }
   },
   "initialized": true,
@@ -101,71 +106,6 @@
       "room_name": "6号棟106号室",
       "total": 90870,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
-    },
-    "20_164_0:000020912": {
-      "access": [
-        "JR常磐線「北千住」駅 徒歩5～7分",
-        "東武伊勢崎線「北千住」駅 徒歩5～7分",
-        "つくばエクスプレス「北千住」駅 徒歩5～7分"
-      ],
-      "area": 52.0,
-      "commonfee": 4200,
-      "danchi_id": "20_164_0",
-      "danchi_name": "日の出町",
-      "floor": 9,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_164_0:000020912",
-      "layout": "2LK",
-      "place": "東京都足立区日ノ出町27",
-      "rent": 120800,
-      "room_id": "000020912",
-      "room_name": "2号棟912号室",
-      "total": 125000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000020912"
-    },
-    "20_178_0:000070918": {
-      "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
-      ],
-      "area": 50.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 9,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070918",
-      "layout": "2LDK",
-      "place": "東京都江東区大島4-1",
-      "rent": 101400,
-      "room_id": "000070918",
-      "room_name": "7号棟918号室",
-      "total": 105300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070918"
-    },
-    "20_225_0:233020318": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 3,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:233020318",
-      "layout": "1DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 74100,
-      "room_id": "233020318",
-      "room_name": "2-33-2号棟318号室",
-      "total": 78300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
     "20_225_0:233070240": {
       "access": [
@@ -273,6 +213,28 @@
       "total": 132600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3630_room.html?JKSS=000020307"
     },
+    "20_544_0:000210401": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅 徒歩11～15分",
+        "小田急小田原線「経堂」駅 徒歩11～19分",
+        "京王線「八幡山」駅バス4～5分 徒歩5～9分"
+      ],
+      "area": 52.0,
+      "commonfee": 5470,
+      "danchi_id": "20_544_0",
+      "danchi_name": "フレール西経堂",
+      "floor": 4,
+      "floor_all": 5,
+      "group": "東京23区:112",
+      "key": "20_544_0:000210401",
+      "layout": "2DK",
+      "place": "東京都世田谷区船橋5-17",
+      "rent": 193300,
+      "room_id": "000210401",
+      "room_name": "21号棟401号室",
+      "total": 198770,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5440_room.html?JKSS=000210401"
+    },
     "20_680_1:000040302": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩4～5分",
@@ -294,6 +256,25 @@
       "room_name": "4号棟302号室",
       "total": 169900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6801_room.html?JKSS=000040302"
+    },
+    "30_583_0:000040503": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
+      ],
+      "area": 79.0,
+      "commonfee": 8000,
+      "danchi_id": "30_583_0",
+      "danchi_name": "浦安マリナイースト２１海園の街",
+      "floor": 5,
+      "floor_all": 8,
+      "key": "30_583_0:000040503",
+      "layout": "3LDK",
+      "place": "千葉県浦安市明海3-2",
+      "rent": 185900,
+      "room_id": "000040503",
+      "room_name": "4号棟503号室",
+      "total": 193900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000040503"
     }
   }
 }

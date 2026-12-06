@@ -87,26 +87,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_160_0:000006106": {
-      "access": [
-        "東武伊勢崎線「西新井」駅 徒歩8～13分"
-      ],
-      "area": 40.0,
-      "commonfee": 4270,
-      "danchi_id": "20_160_0",
-      "danchi_name": "栗原",
-      "floor": 1,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_160_0:000006106",
-      "layout": "2DK",
-      "place": "東京都足立区栗原2-5",
-      "rent": 86600,
-      "room_id": "000006106",
-      "room_name": "6号棟106号室",
-      "total": 90870,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
-    },
     "20_225_0:233070240": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",

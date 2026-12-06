@@ -1,5 +1,16 @@
 {
-  "failures": {},
+  "failures": {
+    "30_312_0": {
+      "count": 1,
+      "last_error": "4回試しても取得できませんでした: HTTPSConnectionPool(host='chintai.r6.ur-net.go.jp', port=443): Read timed out. (read timeout=20.0)",
+      "notified": false
+    },
+    "30_418_0": {
+      "count": 1,
+      "last_error": "4回試しても取得できませんでした: HTTPSConnectionPool(host='chintai.r6.ur-net.go.jp', port=443): Read timed out. (read timeout=20.0)",
+      "notified": false
+    }
+  },
   "geocode": {
     "20_137_1": {
       "lat": 35.792255,
@@ -82,26 +93,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_137_1:000150306": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩2～5分"
-      ],
-      "area": 80.0,
-      "commonfee": 5900,
-      "danchi_id": "20_137_1",
-      "danchi_name": "竹の塚第三アネックス",
-      "floor": 3,
-      "floor_all": 6,
-      "group": "東京23区:121",
-      "key": "20_137_1:000150306",
-      "layout": "3LDK",
-      "place": "東京都足立区竹の塚1-38",
-      "rent": 169300,
-      "room_id": "000150306",
-      "room_name": "15号棟306号室",
-      "total": 175200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1371_room.html?JKSS=000150306"
-    },
     "20_160_0:000006106": {
       "access": [
         "東武伊勢崎線「西新井」駅 徒歩8～13分"

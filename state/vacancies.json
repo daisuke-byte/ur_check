@@ -1,5 +1,11 @@
 {
-  "failures": {},
+  "failures": {
+    "20_225_0": {
+      "count": 1,
+      "last_error": "4回試しても取得できませんでした: HTTPSConnectionPool(host='chintai.r6.ur-net.go.jp', port=443): Read timed out. (read timeout=20.0)",
+      "notified": false
+    }
+  },
   "geocode": {
     "20_137_1": {
       "lat": 35.792255,

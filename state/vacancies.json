@@ -26,6 +26,11 @@
       "lon": 139.829117,
       "place": "東京都江東区大島4-1"
     },
+    "20_196_0": {
+      "lat": 35.544682,
+      "lon": 139.721436,
+      "place": "東京都大田区南六郷2-35"
+    },
     "20_225_0": {
       "lat": 35.785172,
       "lon": 139.662704,
@@ -162,6 +167,26 @@
       "total": 90870,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
     },
+    "20_196_0:000101212": {
+      "access": [
+        "京急本線「雑色」駅 徒歩13～14分"
+      ],
+      "area": 51.0,
+      "commonfee": 3800,
+      "danchi_id": "20_196_0",
+      "danchi_name": "南六郷二丁目",
+      "floor": 12,
+      "floor_all": 14,
+      "group": "東京23区:111",
+      "key": "20_196_0:000101212",
+      "layout": "2DK",
+      "place": "東京都大田区南六郷2-35",
+      "rent": 107000,
+      "room_id": "000101212",
+      "room_name": "1号棟1212号室",
+      "total": 110800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1960_room.html?JKSS=000101212"
+    },
     "20_225_0:233070240": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -226,27 +251,6 @@
       "room_name": "2号棟201号室",
       "total": 199200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5900_room.html?JKSS=000020201"
-    },
-    "20_671_0:000130610": {
-      "access": [
-        "京王線「芦花公園」駅 徒歩5～8分",
-        "京王線「千歳烏山」駅 徒歩6～9分"
-      ],
-      "area": 55.0,
-      "commonfee": 6300,
-      "danchi_id": "20_671_0",
-      "danchi_name": "芦花公園",
-      "floor": 6,
-      "floor_all": 8,
-      "group": "東京23区:112",
-      "key": "20_671_0:000130610",
-      "layout": "1LDK",
-      "place": "東京都世田谷区南烏山2-30",
-      "rent": 182900,
-      "room_id": "000130610",
-      "room_name": "13号棟610号室",
-      "total": 189200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000130610"
     },
     "20_680_1:000040302": {
       "access": [

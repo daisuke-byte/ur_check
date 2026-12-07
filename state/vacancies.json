@@ -205,50 +205,6 @@
       "total": 175000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010603"
     },
-    "20_369_0:070201009": {
-      "access": [
-        "都営大江戸線「光が丘」駅 徒歩5～9分",
-        "東京メトロ有楽町線「地下鉄成増」駅バス9分 徒歩3～7分",
-        "東武東上線「成増」駅バス10分 徒歩3～7分"
-      ],
-      "area": 66.0,
-      "commonfee": 4700,
-      "danchi_id": "20_369_0",
-      "danchi_name": "光が丘パークタウン 大通り南",
-      "floor": 10,
-      "floor_all": 14,
-      "group": "東京23区:120",
-      "key": "20_369_0:070201009",
-      "layout": "3DK",
-      "place": "東京都練馬区光が丘7-3",
-      "rent": 145100,
-      "room_id": "070201009",
-      "room_name": "7-2号棟1009号室",
-      "total": 149800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3690_room.html?JKSS=070201009"
-    },
-    "20_544_0:000210401": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅 徒歩11～15分",
-        "小田急小田原線「経堂」駅 徒歩11～19分",
-        "京王線「八幡山」駅バス4～5分 徒歩5～9分"
-      ],
-      "area": 52.0,
-      "commonfee": 5470,
-      "danchi_id": "20_544_0",
-      "danchi_name": "フレール西経堂",
-      "floor": 4,
-      "floor_all": 5,
-      "group": "東京23区:112",
-      "key": "20_544_0:000210401",
-      "layout": "2DK",
-      "place": "東京都世田谷区船橋5-17",
-      "rent": 193300,
-      "room_id": "000210401",
-      "room_name": "21号棟401号室",
-      "total": 198770,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5440_room.html?JKSS=000210401"
-    },
     "20_590_0:000020201": {
       "access": [
         "都営新宿線「大島」駅 徒歩3～7分",
@@ -313,27 +269,6 @@
       "room_name": "4号棟302号室",
       "total": 169900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6801_room.html?JKSS=000040302"
-    },
-    "20_705_0:000030412": {
-      "access": [
-        "日暮里舎人ライナー「谷在家」駅 徒歩12～14分",
-        "東武大師線「大師前」駅 徒歩16～18分"
-      ],
-      "area": 54.0,
-      "commonfee": 5100,
-      "danchi_id": "20_705_0",
-      "danchi_name": "フレール西新井中央公園",
-      "floor": 4,
-      "floor_all": 8,
-      "group": "東京23区:121",
-      "key": "20_705_0:000030412",
-      "layout": "2LDK",
-      "place": "東京都足立区西新井3-16",
-      "rent": 123300,
-      "room_id": "000030412",
-      "room_name": "3号棟412号室",
-      "total": 128400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7050_room.html?JKSS=000030412"
     }
   }
 }

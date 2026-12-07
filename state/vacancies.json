@@ -162,28 +162,6 @@
       "total": 90870,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
     },
-    "20_164_0:000031028": {
-      "access": [
-        "JR常磐線「北千住」駅 徒歩5～7分",
-        "東武伊勢崎線「北千住」駅 徒歩5～7分",
-        "つくばエクスプレス「北千住」駅 徒歩5～7分"
-      ],
-      "area": 43.0,
-      "commonfee": 4200,
-      "danchi_id": "20_164_0",
-      "danchi_name": "日の出町",
-      "floor": 10,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_164_0:000031028",
-      "layout": "1LDK",
-      "place": "東京都足立区日ノ出町27",
-      "rent": 109100,
-      "room_id": "000031028",
-      "room_name": "3号棟1028号室",
-      "total": 113300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000031028"
-    },
     "20_225_0:233070240": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -204,92 +182,6 @@
       "room_name": "2-33-7号棟240号室",
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
-    },
-    "20_232_0:000100121": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
-        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
-      ],
-      "area": 49.0,
-      "commonfee": 3300,
-      "danchi_id": "20_232_0",
-      "danchi_name": "豊島五丁目",
-      "floor": 1,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_232_0:000100121",
-      "layout": "2DK",
-      "place": "東京都北区豊島5-4",
-      "rent": 90800,
-      "room_id": "000100121",
-      "room_name": "10号棟121号室",
-      "total": 94100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000100121"
-    },
-    "20_234_0:708021207": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
-        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
-        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
-      ],
-      "area": 45.0,
-      "commonfee": 3600,
-      "danchi_id": "20_234_0",
-      "danchi_name": "希望ヶ丘",
-      "floor": 12,
-      "floor_all": 14,
-      "group": "東京23区:112",
-      "key": "20_234_0:708021207",
-      "layout": "2DK",
-      "place": "東京都世田谷区船橋6",
-      "rent": 109300,
-      "room_id": "708021207",
-      "room_name": "7-8-2号棟1207号室",
-      "total": 112900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=708021207"
-    },
-    "20_267_0:000060648": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_267_0",
-      "danchi_name": "王子五丁目",
-      "floor": 6,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_267_0:000060648",
-      "layout": "2DK",
-      "place": "東京都北区王子5-2",
-      "rent": 109300,
-      "room_id": "000060648",
-      "room_name": "6号棟648号室",
-      "total": 113500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000060648"
-    },
-    "20_334_0:000020301": {
-      "access": [
-        "JR常磐線「北千住」駅バス5分 徒歩5～6分",
-        "東京メトロ千代田線「町屋」駅バス6分 徒歩5～6分",
-        "日暮里舎人ライナー「足立小台」駅 徒歩18分"
-      ],
-      "area": 63.0,
-      "commonfee": 5000,
-      "danchi_id": "20_334_0",
-      "danchi_name": "リバーサイド桜木",
-      "floor": 3,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_334_0:000020301",
-      "layout": "3DK",
-      "place": "東京都足立区千住桜木2-17",
-      "rent": 116700,
-      "room_id": "000020301",
-      "room_name": "2号棟301号室",
-      "total": 121700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3340_room.html?JKSS=000020301"
     },
     "20_350_0:000010603": {
       "access": [
@@ -312,27 +204,6 @@
       "room_name": "1号棟603号室",
       "total": 175000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010603"
-    },
-    "20_363_0:000020307": {
-      "access": [
-        "都営三田線「志村三丁目」駅 徒歩11～12分",
-        "都営三田線「志村坂上」駅バス2分 徒歩2～3分"
-      ],
-      "area": 66.0,
-      "commonfee": 3800,
-      "danchi_id": "20_363_0",
-      "danchi_name": "坂下けやき台ハイツ",
-      "floor": 3,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_363_0:000020307",
-      "layout": "3DK",
-      "place": "東京都板橋区坂下2-1",
-      "rent": 128800,
-      "room_id": "000020307",
-      "room_name": "2号棟307号室",
-      "total": 132600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3630_room.html?JKSS=000020307"
     },
     "20_369_0:070201009": {
       "access": [

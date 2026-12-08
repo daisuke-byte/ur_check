@@ -91,6 +91,11 @@
       "lon": 139.705093,
       "place": "東京都北区赤羽北2-22-10"
     },
+    "20_500_0": {
+      "lat": 35.658852,
+      "lon": 139.632675,
+      "place": "東京都世田谷区桜上水1-1"
+    },
     "20_532_0": {
       "lat": 35.774162,
       "lon": 139.784485,
@@ -164,26 +169,6 @@
       "total": 81300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000013301"
     },
-    "20_160_0:000006106": {
-      "access": [
-        "東武伊勢崎線「西新井」駅 徒歩8～13分"
-      ],
-      "area": 40.0,
-      "commonfee": 4270,
-      "danchi_id": "20_160_0",
-      "danchi_name": "栗原",
-      "floor": 1,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_160_0:000006106",
-      "layout": "2DK",
-      "place": "東京都足立区栗原2-5",
-      "rent": 86600,
-      "room_id": "000006106",
-      "room_name": "6号棟106号室",
-      "total": 90870,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000006106"
-    },
     "20_164_0:000020912": {
       "access": [
         "JR常磐線「北千住」駅 徒歩5～7分",
@@ -227,27 +212,27 @@
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
     },
-    "20_255_0:000030918": {
+    "20_234_0:708020627": {
       "access": [
-        "東武亀戸線「東あずま」駅 徒歩3～7分",
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩17～19分",
-        "JR総武線・東武亀戸線「亀戸」駅バス3分 徒歩5～10分"
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
       ],
-      "area": 48.0,
-      "commonfee": 3100,
-      "danchi_id": "20_255_0",
-      "danchi_name": "立花一丁目",
-      "floor": 9,
+      "area": 45.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 6,
       "floor_all": 14,
-      "group": "東京23区:107",
-      "key": "20_255_0:000030918",
-      "layout": "1LDK",
-      "place": "東京都墨田区立花1-26",
-      "rent": 119000,
-      "room_id": "000030918",
-      "room_name": "3号棟918号室",
-      "total": 122100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2550_room.html?JKSS=000030918"
+      "group": "東京23区:112",
+      "key": "20_234_0:708020627",
+      "layout": "2DK",
+      "place": "東京都世田谷区船橋6",
+      "rent": 112600,
+      "room_id": "708020627",
+      "room_name": "7-8-2号棟627号室",
+      "total": 116200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=708020627"
     },
     "20_350_0:000010603": {
       "access": [
@@ -271,25 +256,27 @@
       "total": 175000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010603"
     },
-    "20_532_0:000000606": {
+    "20_500_0:000050202": {
       "access": [
-        "東武伊勢崎線（東京メトロ日比谷線直通）・東武大師線「西新井」駅 徒歩9分"
+        "小田急小田原線「経堂」駅 徒歩10～14分",
+        "東急世田谷線「松原」駅 徒歩11～12分",
+        "京王線「桜上水」駅 徒歩15～18分"
       ],
-      "area": 63.0,
-      "commonfee": 4200,
-      "danchi_id": "20_532_0",
-      "danchi_name": "アーバンライフ西新井",
-      "floor": 6,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_532_0:000000606",
-      "layout": "2LDK",
-      "place": "東京都足立区西新井栄町3-1-1",
-      "rent": 129900,
-      "room_id": "000000606",
-      "room_name": "606号室",
-      "total": 134100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5320_room.html?JKSS=000000606"
+      "area": 54.0,
+      "commonfee": 5150,
+      "danchi_id": "20_500_0",
+      "danchi_name": "経堂赤堤通り",
+      "floor": 2,
+      "floor_all": 7,
+      "group": "東京23区:112",
+      "key": "20_500_0:000050202",
+      "layout": "1LDK",
+      "place": "東京都世田谷区桜上水1-1",
+      "rent": 179200,
+      "room_id": "000050202",
+      "room_name": "5号棟202号室",
+      "total": 184350,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5000_room.html?JKSS=000050202"
     },
     "20_590_0:000020201": {
       "access": [

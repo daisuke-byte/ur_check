@@ -199,6 +199,27 @@
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
     },
+    "20_267_0:000060504": {
+      "access": [
+        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
+        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
+      ],
+      "area": 48.0,
+      "commonfee": 4200,
+      "danchi_id": "20_267_0",
+      "danchi_name": "王子五丁目",
+      "floor": 5,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_267_0:000060504",
+      "layout": "1LDK",
+      "place": "東京都北区王子5-2",
+      "rent": 116700,
+      "room_id": "000060504",
+      "room_name": "6号棟504号室",
+      "total": 120900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000060504"
+    },
     "20_277_0:000030107": {
       "access": [
         "都営新宿線「篠崎」駅 徒歩17～19分",

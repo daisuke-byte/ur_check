@@ -116,6 +116,11 @@
       "lon": 139.705093,
       "place": "東京都北区赤羽北2-22-10"
     },
+    "20_448_1": {
+      "lat": 35.757042,
+      "lon": 139.846375,
+      "place": "東京都葛飾区亀有1-10"
+    },
     "20_500_0": {
       "lat": 35.658852,
       "lon": 139.632675,
@@ -215,27 +220,6 @@
       "total": 125000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000020912"
     },
-    "20_225_0:226060302": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 3,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:226060302",
-      "layout": "2DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 97300,
-      "room_id": "226060302",
-      "room_name": "2-26-6号棟302号室",
-      "total": 101500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226060302"
-    },
     "20_225_0:233070240": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -256,49 +240,6 @@
       "room_name": "2-33-7号棟240号室",
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
-    },
-    "20_267_0:000060504": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_267_0",
-      "danchi_name": "王子五丁目",
-      "floor": 5,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_267_0:000060504",
-      "layout": "1LDK",
-      "place": "東京都北区王子5-2",
-      "rent": 116700,
-      "room_id": "000060504",
-      "room_name": "6号棟504号室",
-      "total": 120900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000060504"
-    },
-    "20_277_0:000030107": {
-      "access": [
-        "都営新宿線「篠崎」駅 徒歩17～19分",
-        "都営新宿線「篠崎」駅バス5分 徒歩2～3分",
-        "JR総武線「小岩」駅バス24分 徒歩2～3分"
-      ],
-      "area": 48.0,
-      "commonfee": 4900,
-      "danchi_id": "20_277_0",
-      "danchi_name": "エステート篠崎（下篠崎町）",
-      "floor": 1,
-      "floor_all": 9,
-      "group": "東京23区:123",
-      "key": "20_277_0:000030107",
-      "layout": "2DK",
-      "place": "東京都江戸川区下篠崎町18",
-      "rent": 83800,
-      "room_id": "000030107",
-      "room_name": "3号棟107号室",
-      "total": 88700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2770_room.html?JKSS=000030107"
     },
     "20_281_0:000081104": {
       "access": [
@@ -344,70 +285,27 @@
       "total": 125300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
     },
-    "20_320_0:000040307": {
+    "20_448_1:000110905": {
       "access": [
-        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
-        "ゆりかもめ「豊洲」駅 徒歩9～12分",
-        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
+        "JR常磐線「亀有」駅 徒歩13～17分",
+        "JR常磐線「亀有」駅バス5分 徒歩2～4分",
+        "京成本線「青砥」駅 徒歩20～22分"
       ],
-      "area": 60.0,
-      "commonfee": 6700,
-      "danchi_id": "20_320_0",
-      "danchi_name": "豊洲四丁目",
-      "floor": 3,
+      "area": 55.0,
+      "commonfee": 6600,
+      "danchi_id": "20_448_1",
+      "danchi_name": "すまいる亀有",
+      "floor": 9,
       "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_320_0:000040307",
+      "group": "東京23区:122",
+      "key": "20_448_1:000110905",
       "layout": "1LDK",
-      "place": "東京都江東区豊洲4-10",
-      "rent": 179700,
-      "room_id": "000040307",
-      "room_name": "4号棟307号室",
-      "total": 186400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040307"
-    },
-    "20_590_0:000020201": {
-      "access": [
-        "都営新宿線「大島」駅 徒歩3～7分",
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩15～18分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩1～5分"
-      ],
-      "area": 78.0,
-      "commonfee": 5500,
-      "danchi_id": "20_590_0",
-      "danchi_name": "シティコート大島",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:108",
-      "key": "20_590_0:000020201",
-      "layout": "3LDK",
-      "place": "東京都江東区大島6-14",
-      "rent": 193700,
-      "room_id": "000020201",
-      "room_name": "2号棟201号室",
-      "total": 199200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5900_room.html?JKSS=000020201"
-    },
-    "20_700_0:000020510": {
-      "access": [
-        "JR常磐線「綾瀬」駅 徒歩12～16分",
-        "東京メトロ千代田線「綾瀬」駅 徒歩12～16分"
-      ],
-      "area": 50.0,
-      "commonfee": 5500,
-      "danchi_id": "20_700_0",
-      "danchi_name": "パークタウン東綾瀬",
-      "floor": 5,
-      "floor_all": 10,
-      "group": "東京23区:121",
-      "key": "20_700_0:000020510",
-      "layout": "2DK",
-      "place": "東京都足立区東綾瀬2-5",
-      "rent": 125400,
-      "room_id": "000020510",
-      "room_name": "2号棟510号室",
-      "total": 130900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7000_room.html?JKSS=000020510"
+      "place": "東京都葛飾区亀有1-10",
+      "rent": 122900,
+      "room_id": "000110905",
+      "room_name": "11号棟905号室",
+      "total": 129500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000110905"
     }
   }
 }

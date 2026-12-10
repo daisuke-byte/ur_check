@@ -121,6 +121,11 @@
       "lon": 139.846375,
       "place": "東京都葛飾区亀有1-10"
     },
+    "20_460_0": {
+      "lat": 35.653099,
+      "lon": 139.596817,
+      "place": "東京都世田谷区上祖師谷4-2"
+    },
     "20_500_0": {
       "lat": 35.658852,
       "lon": 139.632675,
@@ -182,28 +187,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_164_0:000020912": {
-      "access": [
-        "JR常磐線「北千住」駅 徒歩5～7分",
-        "東武伊勢崎線「北千住」駅 徒歩5～7分",
-        "つくばエクスプレス「北千住」駅 徒歩5～7分"
-      ],
-      "area": 52.0,
-      "commonfee": 4200,
-      "danchi_id": "20_164_0",
-      "danchi_name": "日の出町",
-      "floor": 9,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_164_0:000020912",
-      "layout": "2LK",
-      "place": "東京都足立区日ノ出町27",
-      "rent": 120800,
-      "room_id": "000020912",
-      "room_name": "2号棟912号室",
-      "total": 125000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000020912"
-    },
     "20_225_0:229030631": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -224,27 +207,6 @@
       "room_name": "2-29-3号棟631号室",
       "total": 108300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=229030631"
-    },
-    "20_225_0:233020618": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 6,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:233020618",
-      "layout": "1DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 74600,
-      "room_id": "233020618",
-      "room_name": "2-33-2号棟618号室",
-      "total": 78800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618"
     },
     "20_225_0:233070240": {
       "access": [
@@ -267,6 +229,28 @@
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
     },
+    "20_281_0:000081104": {
+      "access": [
+        "JR常盤線「亀有」駅 徒歩18～23分",
+        "JR常磐線「亀有」駅バス3分 徒歩2～4分",
+        "東京メトロ千代田線「北綾瀬」駅 徒歩16～19分"
+      ],
+      "area": 60.0,
+      "commonfee": 3700,
+      "danchi_id": "20_281_0",
+      "danchi_name": "大谷田一丁目",
+      "floor": 11,
+      "floor_all": 14,
+      "group": "東京23区:121",
+      "key": "20_281_0:000081104",
+      "layout": "2LDK",
+      "place": "東京都足立区大谷田1-1",
+      "rent": 98000,
+      "room_id": "000081104",
+      "room_name": "8号棟1104号室",
+      "total": 101700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2810_room.html?JKSS=000081104"
+    },
     "20_296_0:000020507": {
       "access": [
         "京成本線「青砥」駅 徒歩11分",
@@ -288,6 +272,27 @@
       "room_name": "2号棟507号室",
       "total": 125300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
+    },
+    "20_460_0:000020227": {
+      "access": [
+        "小田急小田原線「成城学園前」駅バス7分 徒歩2～3分 または「成城学園前」駅 徒歩21分",
+        "京王線「千歳烏山」駅バス12分 徒歩2～3分"
+      ],
+      "area": 62.0,
+      "commonfee": 3800,
+      "danchi_id": "20_460_0",
+      "danchi_name": "成城通りパークウエスト",
+      "floor": 2,
+      "floor_all": 5,
+      "group": "東京23区:112",
+      "key": "20_460_0:000020227",
+      "layout": "3DK",
+      "place": "東京都世田谷区上祖師谷4-2",
+      "rent": 176400,
+      "room_id": "000020227",
+      "room_name": "2号棟227号室",
+      "total": 180200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4600_room.html?JKSS=000020227"
     },
     "20_646_0:000000208": {
       "access": [

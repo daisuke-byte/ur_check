@@ -227,26 +227,27 @@
       "total": 90870,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000013205"
     },
-    "20_225_0:229030631": {
+    "20_178_0:000020212": {
       "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
+        "都営新宿線「西大島」駅 徒歩5～10分",
+        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
+        "都営新宿線「大島」駅 徒歩7～12分"
       ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 6,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:229030631",
-      "layout": "1LDK",
-      "place": "東京都板橋区高島平2",
-      "rent": 104100,
-      "room_id": "229030631",
-      "room_name": "2-29-3号棟631号室",
-      "total": 108300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=229030631"
+      "area": 48.0,
+      "commonfee": 3900,
+      "danchi_id": "20_178_0",
+      "danchi_name": "大島四丁目",
+      "floor": 2,
+      "floor_all": 9,
+      "group": "東京23区:108",
+      "key": "20_178_0:000020212",
+      "layout": "2LDK",
+      "place": "東京都江東区大島4-1",
+      "rent": 94000,
+      "room_id": "000020212",
+      "room_name": "2号棟212号室",
+      "total": 97900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000020212"
     },
     "20_225_0:233070240": {
       "access": [
@@ -289,48 +290,6 @@
       "room_name": "1号棟606号室",
       "total": 93600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000010606"
-    },
-    "20_280_0:000011331": {
-      "access": [
-        "JR埼京線「北赤羽」駅 徒歩6～7分"
-      ],
-      "area": 48.0,
-      "commonfee": 4000,
-      "danchi_id": "20_280_0",
-      "danchi_name": "赤羽北二丁目",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_280_0:000011331",
-      "layout": "1LDK",
-      "place": "東京都北区赤羽北2-15",
-      "rent": 117900,
-      "room_id": "000011331",
-      "room_name": "1号棟1331号室",
-      "total": 121900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000011331"
-    },
-    "20_281_0:000081104": {
-      "access": [
-        "JR常盤線「亀有」駅 徒歩18～23分",
-        "JR常磐線「亀有」駅バス3分 徒歩2～4分",
-        "東京メトロ千代田線「北綾瀬」駅 徒歩16～19分"
-      ],
-      "area": 60.0,
-      "commonfee": 3700,
-      "danchi_id": "20_281_0",
-      "danchi_name": "大谷田一丁目",
-      "floor": 11,
-      "floor_all": 14,
-      "group": "東京23区:121",
-      "key": "20_281_0:000081104",
-      "layout": "2LDK",
-      "place": "東京都足立区大谷田1-1",
-      "rent": 98000,
-      "room_id": "000081104",
-      "room_name": "8号棟1104号室",
-      "total": 101700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2810_room.html?JKSS=000081104"
     },
     "20_448_1:000020407": {
       "access": [

@@ -253,6 +253,26 @@
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
     },
+    "20_280_0:000010628": {
+      "access": [
+        "JR埼京線「北赤羽」駅 徒歩6～7分"
+      ],
+      "area": 50.0,
+      "commonfee": 4000,
+      "danchi_id": "20_280_0",
+      "danchi_name": "赤羽北二丁目",
+      "floor": 6,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_280_0:000010628",
+      "layout": "1LDK",
+      "place": "東京都北区赤羽北2-15",
+      "rent": 121700,
+      "room_id": "000010628",
+      "room_name": "1号棟628号室",
+      "total": 125700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000010628"
+    },
     "20_448_1:000020407": {
       "access": [
         "JR常磐線「亀有」駅 徒歩13～17分",

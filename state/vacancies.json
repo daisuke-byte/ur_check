@@ -156,6 +156,11 @@
       "lon": 139.83638,
       "place": "東京都江東区大島6-14"
     },
+    "20_624_0": {
+      "lat": 35.736294,
+      "lon": 139.803864,
+      "place": "東京都荒川区南千住4-9"
+    },
     "20_646_0": {
       "lat": 35.657471,
       "lon": 139.817337,
@@ -327,28 +332,6 @@
       "total": 101700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2810_room.html?JKSS=000081104"
     },
-    "20_296_0:000020507": {
-      "access": [
-        "京成本線「青砥」駅 徒歩11分",
-        "京成本線「青砥」駅バス3分 徒歩1～2分",
-        "京成押上線「青砥」駅 徒歩11分"
-      ],
-      "area": 69.0,
-      "commonfee": 4700,
-      "danchi_id": "20_296_0",
-      "danchi_name": "青戸第四",
-      "floor": 5,
-      "floor_all": 5,
-      "group": "東京23区:122",
-      "key": "20_296_0:000020507",
-      "layout": "3DK",
-      "place": "東京都葛飾区青戸4-25",
-      "rent": 120600,
-      "room_id": "000020507",
-      "room_name": "2号棟507号室",
-      "total": 125300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
-    },
     "20_448_1:000020407": {
       "access": [
         "JR常磐線「亀有」駅 徒歩13～17分",
@@ -371,26 +354,27 @@
       "total": 113600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000020407"
     },
-    "20_460_0:000020227": {
+    "20_624_0:000021112": {
       "access": [
-        "小田急小田原線「成城学園前」駅バス7分 徒歩2～3分 または「成城学園前」駅 徒歩21分",
-        "京王線「千歳烏山」駅バス12分 徒歩2～3分"
+        "JR常磐線快速「南千住」駅 徒歩7～8分",
+        "東京メトロ日比谷線「南千住」駅 徒歩7～8分",
+        "つくばエクスプレス「南千住」駅 徒歩7～9分"
       ],
-      "area": 62.0,
-      "commonfee": 3800,
-      "danchi_id": "20_460_0",
-      "danchi_name": "成城通りパークウエスト",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:112",
-      "key": "20_460_0:000020227",
-      "layout": "3DK",
-      "place": "東京都世田谷区上祖師谷4-2",
-      "rent": 176400,
-      "room_id": "000020227",
-      "room_name": "2号棟227号室",
-      "total": 180200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4600_room.html?JKSS=000020227"
+      "area": 54.0,
+      "commonfee": 5400,
+      "danchi_id": "20_624_0",
+      "danchi_name": "リバーハープタワー南千住",
+      "floor": 11,
+      "floor_all": 38,
+      "group": "東京23区:118",
+      "key": "20_624_0:000021112",
+      "layout": "1LDK",
+      "place": "東京都荒川区南千住4-9",
+      "rent": 147200,
+      "room_id": "000021112",
+      "room_name": "2号棟1112号室",
+      "total": 152600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6240_room.html?JKSS=000021112"
     },
     "20_646_0:000000208": {
       "access": [
@@ -414,28 +398,6 @@
       "total": 157000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6460_room.html?JKSS=000000208"
     },
-    "20_646_0:000000505": {
-      "access": [
-        "JR京葉線「潮見」駅 徒歩2分",
-        "東京メトロ東西線「東陽町」駅バス11分 徒歩2分",
-        "東京メトロ有楽町線「辰巳」駅 徒歩24分"
-      ],
-      "area": 51.0,
-      "commonfee": 6800,
-      "danchi_id": "20_646_0",
-      "danchi_name": "潮見駅前プラザ二番街",
-      "floor": 5,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_646_0:000000505",
-      "layout": "1LDK",
-      "place": "東京都江東区潮見2-7-1",
-      "rent": 128700,
-      "room_id": "000000505",
-      "room_name": "505号室",
-      "total": 135500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6460_room.html?JKSS=000000505"
-    },
     "20_663_0:000050201": {
       "access": [
         "JR常磐線快速「南千住」駅 徒歩13～15分",
@@ -457,27 +419,6 @@
       "room_name": "5号棟201号室",
       "total": 191300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6630_room.html?JKSS=000050201"
-    },
-    "20_674_0:000010504": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス13分 徒歩1～2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩19～20分"
-      ],
-      "area": 63.0,
-      "commonfee": 7600,
-      "danchi_id": "20_674_0",
-      "danchi_name": "ハートアイランド新田一番街",
-      "floor": 5,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_674_0:000010504",
-      "layout": "1LDK",
-      "place": "東京都足立区新田3",
-      "rent": 140300,
-      "room_id": "000010504",
-      "room_name": "1号棟504号室",
-      "total": 147900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6740_room.html?JKSS=000010504"
     },
     "20_680_1:000040302": {
       "access": [

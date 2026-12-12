@@ -41,6 +41,11 @@
       "lon": 139.721436,
       "place": "東京都大田区南六郷2-35"
     },
+    "20_216_0": {
+      "lat": 35.782475,
+      "lon": 139.768677,
+      "place": "東京都足立区江北6-30"
+    },
     "20_225_0": {
       "lat": 35.785172,
       "lon": 139.662704,
@@ -273,26 +278,6 @@
       "total": 73600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000054204"
     },
-    "20_160_0:000013205": {
-      "access": [
-        "東武伊勢崎線「西新井」駅 徒歩8～13分"
-      ],
-      "area": 40.0,
-      "commonfee": 4270,
-      "danchi_id": "20_160_0",
-      "danchi_name": "栗原",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_160_0:000013205",
-      "layout": "1LDK",
-      "place": "東京都足立区栗原2-5",
-      "rent": 86600,
-      "room_id": "000013205",
-      "room_name": "13号棟205号室",
-      "total": 90870,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000013205"
-    },
     "20_164_0:000040712": {
       "access": [
         "JR常磐線「北千住」駅 徒歩5～7分",
@@ -314,6 +299,27 @@
       "room_name": "4号棟712号室",
       "total": 129900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1640_room.html?JKSS=000040712"
+    },
+    "20_216_0:030001103": {
+      "access": [
+        "日暮里舎人ライナー「西新井大師西」駅 徒歩2～6分",
+        "東武伊勢崎線「西新井」駅バス9分 徒歩2～6分"
+      ],
+      "area": 43.0,
+      "commonfee": 3300,
+      "danchi_id": "20_216_0",
+      "danchi_name": "江北六丁目",
+      "floor": 1,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_216_0:030001103",
+      "layout": "2DK",
+      "place": "東京都足立区江北6-30",
+      "rent": 74900,
+      "room_id": "030001103",
+      "room_name": "30-1号棟103号室",
+      "total": 78200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2160_room.html?JKSS=030001103"
     },
     "20_225_0:233020318": {
       "access": [
@@ -357,28 +363,6 @@
       "total": 97800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
     },
-    "20_309_0:000010807": {
-      "access": [
-        "都営新宿線「船堀」駅 徒歩6～8分",
-        "東京メトロ東西線「西葛西」駅バス12～15分 徒歩8分",
-        "JR総武線「新小岩」駅バス24分 徒歩8分"
-      ],
-      "area": 61.0,
-      "commonfee": 5000,
-      "danchi_id": "20_309_0",
-      "danchi_name": "船堀一丁目",
-      "floor": 8,
-      "floor_all": 11,
-      "group": "東京23区:123",
-      "key": "20_309_0:000010807",
-      "layout": "3DK",
-      "place": "東京都江戸川区船堀1-1",
-      "rent": 125300,
-      "room_id": "000010807",
-      "room_name": "1号棟807号室",
-      "total": 130300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3090_room.html?JKSS=000010807"
-    },
     "20_476_0:000100206": {
       "access": [
         "都営三田線「蓮根」駅 徒歩3～7分",
@@ -420,28 +404,6 @@
       "room_name": "D号棟308号室",
       "total": 161200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5780_room.html?JKSS=000D00308"
-    },
-    "20_596_0:000220803": {
-      "access": [
-        "JR総武線・東武亀戸線「亀戸」駅 徒歩6～7分",
-        "都営新宿線「西大島」駅 徒歩17分",
-        "JR総武線・東京メトロ半蔵門線「錦糸町」駅 徒歩9～10分"
-      ],
-      "area": 58.0,
-      "commonfee": 5400,
-      "danchi_id": "20_596_0",
-      "danchi_name": "アーバンライフ亀戸",
-      "floor": 8,
-      "floor_all": 12,
-      "group": "東京23区:108",
-      "key": "20_596_0:000220803",
-      "layout": "1LDK",
-      "place": "東京都江東区亀戸2-1",
-      "rent": 168400,
-      "room_id": "000220803",
-      "room_name": "22号棟803号室",
-      "total": 173800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5960_room.html?JKSS=000220803"
     },
     "20_674_0:000010307": {
       "access": [

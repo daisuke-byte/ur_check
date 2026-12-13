@@ -272,27 +272,27 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_178_0:000070718": {
+    "20_296_0:000020507": {
       "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
+        "京成本線「青砥」駅 徒歩11分",
+        "京成本線「青砥」駅バス3分 徒歩1～2分",
+        "京成押上線「青砥」駅 徒歩11分"
       ],
-      "area": 50.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 7,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070718",
-      "layout": "2LDK",
-      "place": "東京都江東区大島4-1",
-      "rent": 94800,
-      "room_id": "000070718",
-      "room_name": "7号棟718号室",
-      "total": 98700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070718"
+      "area": 69.0,
+      "commonfee": 4700,
+      "danchi_id": "20_296_0",
+      "danchi_name": "青戸第四",
+      "floor": 5,
+      "floor_all": 5,
+      "group": "東京23区:122",
+      "key": "20_296_0:000020507",
+      "layout": "3DK",
+      "place": "東京都葛飾区青戸4-25",
+      "rent": 120600,
+      "room_id": "000020507",
+      "room_name": "2号棟507号室",
+      "total": 125300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
     },
     "20_380_0:000010218": {
       "access": [
@@ -315,6 +315,26 @@
       "room_name": "1号棟218号室",
       "total": 92400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
+    },
+    "20_401_0:000001310": {
+      "access": [
+        "JR埼京線「北赤羽」駅 徒歩5分"
+      ],
+      "area": 58.0,
+      "commonfee": 4600,
+      "danchi_id": "20_401_0",
+      "danchi_name": "赤羽北二丁目ハイツ",
+      "floor": 13,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_401_0:000001310",
+      "layout": "3DK",
+      "place": "東京都北区赤羽北2-22-10",
+      "rent": 137800,
+      "room_id": "000001310",
+      "room_name": "1310号室",
+      "total": 142400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4010_room.html?JKSS=000001310"
     },
     "20_600_0:000021305": {
       "access": [

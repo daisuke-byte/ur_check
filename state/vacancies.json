@@ -294,6 +294,72 @@
       "total": 86000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
     },
+    "20_178_0:000070708": {
+      "access": [
+        "都営新宿線「西大島」駅 徒歩5～10分",
+        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
+        "都営新宿線「大島」駅 徒歩7～12分"
+      ],
+      "area": 48.0,
+      "commonfee": 3900,
+      "danchi_id": "20_178_0",
+      "danchi_name": "大島四丁目",
+      "floor": 7,
+      "floor_all": 9,
+      "group": "東京23区:108",
+      "key": "20_178_0:000070708",
+      "layout": "2LDK",
+      "place": "東京都江東区大島4-1",
+      "rent": 97600,
+      "room_id": "000070708",
+      "room_name": "7号棟708号室",
+      "total": 101500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070708"
+    },
+    "20_178_0:000070709": {
+      "access": [
+        "都営新宿線「西大島」駅 徒歩5～10分",
+        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
+        "都営新宿線「大島」駅 徒歩7～12分"
+      ],
+      "area": 48.0,
+      "commonfee": 3900,
+      "danchi_id": "20_178_0",
+      "danchi_name": "大島四丁目",
+      "floor": 7,
+      "floor_all": 9,
+      "group": "東京23区:108",
+      "key": "20_178_0:000070709",
+      "layout": "2LDK",
+      "place": "東京都江東区大島4-1",
+      "rent": 91200,
+      "room_id": "000070709",
+      "room_name": "7号棟709号室",
+      "total": 95100,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070709"
+    },
+    "20_178_0:000070718": {
+      "access": [
+        "都営新宿線「西大島」駅 徒歩5～10分",
+        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
+        "都営新宿線「大島」駅 徒歩7～12分"
+      ],
+      "area": 50.0,
+      "commonfee": 3900,
+      "danchi_id": "20_178_0",
+      "danchi_name": "大島四丁目",
+      "floor": 7,
+      "floor_all": 9,
+      "group": "東京23区:108",
+      "key": "20_178_0:000070718",
+      "layout": "2LDK",
+      "place": "東京都江東区大島4-1",
+      "rent": 94800,
+      "room_id": "000070718",
+      "room_name": "7号棟718号室",
+      "total": 98700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070718"
+    },
     "20_380_0:000010218": {
       "access": [
         "都営新宿線「一之江」駅 徒歩14分",

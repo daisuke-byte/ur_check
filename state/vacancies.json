@@ -272,72 +272,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_130_0:000012206": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
-        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
-        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
-      ],
-      "area": 40.0,
-      "commonfee": 3500,
-      "danchi_id": "20_130_0",
-      "danchi_name": "竹の塚第一",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_130_0:000012206",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚3-11",
-      "rent": 82500,
-      "room_id": "000012206",
-      "room_name": "12号棟206号室",
-      "total": 86000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
-    },
-    "20_178_0:000070708": {
-      "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
-      ],
-      "area": 48.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 7,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070708",
-      "layout": "2LDK",
-      "place": "東京都江東区大島4-1",
-      "rent": 97600,
-      "room_id": "000070708",
-      "room_name": "7号棟708号室",
-      "total": 101500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070708"
-    },
-    "20_178_0:000070709": {
-      "access": [
-        "都営新宿線「西大島」駅 徒歩5～10分",
-        "JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分",
-        "都営新宿線「大島」駅 徒歩7～12分"
-      ],
-      "area": 48.0,
-      "commonfee": 3900,
-      "danchi_id": "20_178_0",
-      "danchi_name": "大島四丁目",
-      "floor": 7,
-      "floor_all": 9,
-      "group": "東京23区:108",
-      "key": "20_178_0:000070709",
-      "layout": "2LDK",
-      "place": "東京都江東区大島4-1",
-      "rent": 91200,
-      "room_id": "000070709",
-      "room_name": "7号棟709号室",
-      "total": 95100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070709"
-    },
     "20_178_0:000070718": {
       "access": [
         "都営新宿線「西大島」駅 徒歩5～10分",
@@ -402,6 +336,28 @@
       "room_name": "2号棟1305号室",
       "total": 151500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6000_room.html?JKSS=000021305"
+    },
+    "20_646_0:000000505": {
+      "access": [
+        "JR京葉線「潮見」駅 徒歩2分",
+        "東京メトロ東西線「東陽町」駅バス11分 徒歩2分",
+        "東京メトロ有楽町線「辰巳」駅 徒歩24分"
+      ],
+      "area": 51.0,
+      "commonfee": 6800,
+      "danchi_id": "20_646_0",
+      "danchi_name": "潮見駅前プラザ二番街",
+      "floor": 5,
+      "floor_all": 14,
+      "group": "東京23区:108",
+      "key": "20_646_0:000000505",
+      "layout": "1LDK",
+      "place": "東京都江東区潮見2-7-1",
+      "rent": 128700,
+      "room_id": "000000505",
+      "room_name": "505号室",
+      "total": 135500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6460_room.html?JKSS=000000505"
     },
     "20_674_0:000010307": {
       "access": [

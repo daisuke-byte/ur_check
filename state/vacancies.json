@@ -277,6 +277,47 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_131_0:000012305": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
+      ],
+      "area": 39.0,
+      "commonfee": 4800,
+      "danchi_id": "20_131_0",
+      "danchi_name": "竹の塚第二",
+      "floor": 3,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_131_0:000012305",
+      "layout": "2DK",
+      "place": "東京都足立区竹の塚1-5",
+      "rent": 78600,
+      "room_id": "000012305",
+      "room_name": "12号棟305号室",
+      "total": 83400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305"
+    },
+    "20_225_0:233020616": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 33.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 6,
+      "floor_all": 14,
+      "group": "東京23区:119",
+      "key": "20_225_0:233020616",
+      "layout": "1DK",
+      "place": "東京都板橋区高島平2",
+      "rent": 71000,
+      "room_id": "233020616",
+      "room_name": "2-33-2号棟616号室",
+      "total": 75200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020616"
+    },
     "20_241_0:000030135": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～8分",
@@ -299,28 +340,6 @@
       "total": 104700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000030135"
     },
-    "20_296_0:000020507": {
-      "access": [
-        "京成本線「青砥」駅 徒歩11分",
-        "京成本線「青砥」駅バス3分 徒歩1～2分",
-        "京成押上線「青砥」駅 徒歩11分"
-      ],
-      "area": 69.0,
-      "commonfee": 4700,
-      "danchi_id": "20_296_0",
-      "danchi_name": "青戸第四",
-      "floor": 5,
-      "floor_all": 5,
-      "group": "東京23区:122",
-      "key": "20_296_0:000020507",
-      "layout": "3DK",
-      "place": "東京都葛飾区青戸4-25",
-      "rent": 120600,
-      "room_id": "000020507",
-      "room_name": "2号棟507号室",
-      "total": 125300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
-    },
     "20_380_0:000010218": {
       "access": [
         "都営新宿線「一之江」駅 徒歩14分",
@@ -342,69 +361,6 @@
       "room_name": "1号棟218号室",
       "total": 92400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
-    },
-    "20_401_0:000001310": {
-      "access": [
-        "JR埼京線「北赤羽」駅 徒歩5分"
-      ],
-      "area": 58.0,
-      "commonfee": 4600,
-      "danchi_id": "20_401_0",
-      "danchi_name": "赤羽北二丁目ハイツ",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_401_0:000001310",
-      "layout": "3DK",
-      "place": "東京都北区赤羽北2-22-10",
-      "rent": 137800,
-      "room_id": "000001310",
-      "room_name": "1310号室",
-      "total": 142400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4010_room.html?JKSS=000001310"
-    },
-    "20_600_0:000021305": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩6～7分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩16～17分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_600_0",
-      "danchi_name": "フレーシェル王子神谷",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_600_0:000021305",
-      "layout": "1LDK",
-      "place": "東京都北区豊島8-27",
-      "rent": 147300,
-      "room_id": "000021305",
-      "room_name": "2号棟1305号室",
-      "total": 151500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6000_room.html?JKSS=000021305"
-    },
-    "20_646_0:000000505": {
-      "access": [
-        "JR京葉線「潮見」駅 徒歩2分",
-        "東京メトロ東西線「東陽町」駅バス11分 徒歩2分",
-        "東京メトロ有楽町線「辰巳」駅 徒歩24分"
-      ],
-      "area": 51.0,
-      "commonfee": 6800,
-      "danchi_id": "20_646_0",
-      "danchi_name": "潮見駅前プラザ二番街",
-      "floor": 5,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_646_0:000000505",
-      "layout": "1LDK",
-      "place": "東京都江東区潮見2-7-1",
-      "rent": 128700,
-      "room_id": "000000505",
-      "room_name": "505号室",
-      "total": 135500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6460_room.html?JKSS=000000505"
     },
     "20_674_0:000010307": {
       "access": [

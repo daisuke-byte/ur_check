@@ -181,6 +181,11 @@
       "lon": 139.677261,
       "place": "東京都板橋区蓮根2-30"
     },
+    "20_491_1": {
+      "lat": 35.746082,
+      "lon": 139.851303,
+      "place": "東京都葛飾区青戸3-19"
+    },
     "20_500_0": {
       "lat": 35.658852,
       "lon": 139.632675,
@@ -282,26 +287,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_131_0:000012305": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
-      ],
-      "area": 39.0,
-      "commonfee": 4800,
-      "danchi_id": "20_131_0",
-      "danchi_name": "竹の塚第二",
-      "floor": 3,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_131_0:000012305",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚1-5",
-      "rent": 78600,
-      "room_id": "000012305",
-      "room_name": "12号棟305号室",
-      "total": 83400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305"
-    },
     "20_225_0:233020616": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -345,28 +330,6 @@
       "total": 104700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000030135"
     },
-    "20_348_0:003011302": {
-      "access": [
-        "東京メトロ東西線「西葛西」駅 徒歩9分",
-        "東京メトロ東西線「葛西」駅 徒歩23～24分",
-        "JR京葉線「葛西臨海公園」駅 徒歩32分"
-      ],
-      "area": 42.0,
-      "commonfee": 4100,
-      "danchi_id": "20_348_0",
-      "danchi_name": "葛西クリーンタウン 清新プラザ",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:123",
-      "key": "20_348_0:003011302",
-      "layout": "1LDK",
-      "place": "東京都江戸川区清新町1-3",
-      "rent": 106900,
-      "room_id": "003011302",
-      "room_name": "3-1号棟1302号室",
-      "total": 111000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3480_room.html?JKSS=003011302"
-    },
     "20_380_0:000010218": {
       "access": [
         "都営新宿線「一之江」駅 徒歩14分",
@@ -388,6 +351,27 @@
       "room_name": "1号棟218号室",
       "total": 92400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
+    },
+    "20_491_1:000250104": {
+      "access": [
+        "京成本線「青砥」駅 徒歩4～9分",
+        "京成押上線「青砥」駅 徒歩4～9分"
+      ],
+      "area": 52.0,
+      "commonfee": 5600,
+      "danchi_id": "20_491_1",
+      "danchi_name": "青戸第一",
+      "floor": 1,
+      "floor_all": 8,
+      "group": "東京23区:122",
+      "key": "20_491_1:000250104",
+      "layout": "1LDK",
+      "place": "東京都葛飾区青戸3-19",
+      "rent": 128200,
+      "room_id": "000250104",
+      "room_name": "25号棟104号室",
+      "total": 133800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4911_room.html?JKSS=000250104"
     },
     "20_674_0:000010307": {
       "access": [

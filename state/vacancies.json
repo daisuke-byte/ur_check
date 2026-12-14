@@ -352,27 +352,6 @@
       "total": 92400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
     },
-    "20_491_1:000250104": {
-      "access": [
-        "京成本線「青砥」駅 徒歩4～9分",
-        "京成押上線「青砥」駅 徒歩4～9分"
-      ],
-      "area": 52.0,
-      "commonfee": 5600,
-      "danchi_id": "20_491_1",
-      "danchi_name": "青戸第一",
-      "floor": 1,
-      "floor_all": 8,
-      "group": "東京23区:122",
-      "key": "20_491_1:000250104",
-      "layout": "1LDK",
-      "place": "東京都葛飾区青戸3-19",
-      "rent": 128200,
-      "room_id": "000250104",
-      "room_name": "25号棟104号室",
-      "total": 133800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4911_room.html?JKSS=000250104"
-    },
     "20_674_0:000010307": {
       "access": [
         "JR京浜東北・根岸線「王子」駅バス13分 徒歩1～2分",

@@ -121,6 +121,11 @@
       "lon": 139.858414,
       "place": "東京都江戸川区船堀1-1"
     },
+    "20_319_0": {
+      "lat": 35.74725,
+      "lon": 139.848648,
+      "place": "東京都葛飾区青戸3-9-1"
+    },
     "20_320_0": {
       "lat": 35.653416,
       "lon": 139.801849,
@@ -292,47 +297,46 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_117_0:000031406": {
+    "20_131_0:000012305": {
       "access": [
-        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
-        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+        "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
       ],
-      "area": 43.0,
-      "commonfee": 4500,
-      "danchi_id": "20_117_0",
-      "danchi_name": "花畑",
-      "floor": 4,
+      "area": 39.0,
+      "commonfee": 4800,
+      "danchi_id": "20_131_0",
+      "danchi_name": "竹の塚第二",
+      "floor": 3,
       "floor_all": 5,
       "group": "東京23区:121",
-      "key": "20_117_0:000031406",
+      "key": "20_131_0:000012305",
       "layout": "2DK",
-      "place": "東京都足立区花畑5",
-      "rent": 69100,
-      "room_id": "000031406",
-      "room_name": "31号棟406号室",
-      "total": 73600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000031406"
+      "place": "東京都足立区竹の塚1-5",
+      "rent": 78600,
+      "room_id": "000012305",
+      "room_name": "12号棟305号室",
+      "total": 83400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305"
     },
-    "20_117_0:000035405": {
+    "20_216_0:027006101": {
       "access": [
-        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
-        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+        "日暮里舎人ライナー「西新井大師西」駅 徒歩2～6分",
+        "東武伊勢崎線「西新井」駅バス9分 徒歩2～6分"
       ],
-      "area": 37.0,
-      "commonfee": 4500,
-      "danchi_id": "20_117_0",
-      "danchi_name": "花畑",
-      "floor": 4,
+      "area": 41.0,
+      "commonfee": 3300,
+      "danchi_id": "20_216_0",
+      "danchi_name": "江北六丁目",
+      "floor": 1,
       "floor_all": 5,
       "group": "東京23区:121",
-      "key": "20_117_0:000035405",
+      "key": "20_216_0:027006101",
       "layout": "2DK",
-      "place": "東京都足立区花畑5",
-      "rent": 58800,
-      "room_id": "000035405",
-      "room_name": "35号棟405号室",
-      "total": 63300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000035405"
+      "place": "東京都足立区江北6-30",
+      "rent": 81300,
+      "room_id": "027006101",
+      "room_name": "27-6号棟101号室",
+      "total": 84600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2160_room.html?JKSS=027006101"
     },
     "20_225_0:228040508": {
       "access": [
@@ -355,7 +359,7 @@
       "total": 72500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040508"
     },
-    "20_225_0:233020616": {
+    "20_225_0:228060226": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
         "都営三田線「新高島平」駅 徒歩4～22分"
@@ -364,17 +368,17 @@
       "commonfee": 4200,
       "danchi_id": "20_225_0",
       "danchi_name": "高島平",
-      "floor": 6,
+      "floor": 2,
       "floor_all": 14,
       "group": "東京23区:119",
-      "key": "20_225_0:233020616",
+      "key": "20_225_0:228060226",
       "layout": "1DK",
       "place": "東京都板橋区高島平2",
-      "rent": 71000,
-      "room_id": "233020616",
-      "room_name": "2-33-2号棟616号室",
-      "total": 75200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020616"
+      "rent": 68300,
+      "room_id": "228060226",
+      "room_name": "2-28-6号棟226号室",
+      "total": 72500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228060226"
     },
     "20_241_0:000030135": {
       "access": [
@@ -398,6 +402,26 @@
       "total": 104700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000030135"
     },
+    "20_319_0:000000513": {
+      "access": [
+        "京成本線・京成押上線「青砥」駅 徒歩10分"
+      ],
+      "area": 55.0,
+      "commonfee": 3800,
+      "danchi_id": "20_319_0",
+      "danchi_name": "青戸第五",
+      "floor": 5,
+      "floor_all": 10,
+      "group": "東京23区:122",
+      "key": "20_319_0:000000513",
+      "layout": "2DK",
+      "place": "東京都葛飾区青戸3-9-1",
+      "rent": 112600,
+      "room_id": "000000513",
+      "room_name": "513号室",
+      "total": 116400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3190_room.html?JKSS=000000513"
+    },
     "20_350_0:000010607": {
       "access": [
         "都営大江戸線「光が丘」駅 徒歩5分",
@@ -419,28 +443,6 @@
       "room_name": "1号棟607号室",
       "total": 175000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010607"
-    },
-    "20_380_0:000010218": {
-      "access": [
-        "都営新宿線「一之江」駅 徒歩14分",
-        "JR総武線「新小岩」駅バス19分 徒歩3分",
-        "東京メトロ東西線「葛西」駅バス14分 徒歩3分"
-      ],
-      "area": 40.0,
-      "commonfee": 5000,
-      "danchi_id": "20_380_0",
-      "danchi_name": "エステート一之江（エステート松江）",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:123",
-      "key": "20_380_0:000010218",
-      "layout": "1DK",
-      "place": "東京都江戸川区松江7-26-1",
-      "rent": 87400,
-      "room_id": "000010218",
-      "room_name": "1号棟218号室",
-      "total": 92400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
     },
     "20_631_0:000001304": {
       "access": [

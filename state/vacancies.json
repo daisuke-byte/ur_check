@@ -307,27 +307,7 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_131_0:000012305": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
-      ],
-      "area": 39.0,
-      "commonfee": 4800,
-      "danchi_id": "20_131_0",
-      "danchi_name": "竹の塚第二",
-      "floor": 3,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_131_0:000012305",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚1-5",
-      "rent": 78600,
-      "room_id": "000012305",
-      "room_name": "12号棟305号室",
-      "total": 83400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305"
-    },
-    "20_225_0:228040508": {
+    "20_225_0:233020318": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
         "都営三田線「新高島平」駅 徒歩4～22分"
@@ -336,17 +316,17 @@
       "commonfee": 4200,
       "danchi_id": "20_225_0",
       "danchi_name": "高島平",
-      "floor": 5,
-      "floor_all": 11,
+      "floor": 3,
+      "floor_all": 14,
       "group": "東京23区:119",
-      "key": "20_225_0:228040508",
+      "key": "20_225_0:233020318",
       "layout": "1DK",
       "place": "東京都板橋区高島平2",
-      "rent": 68300,
-      "room_id": "228040508",
-      "room_name": "2-28-4号棟508号室",
-      "total": 72500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040508"
+      "rent": 74100,
+      "room_id": "233020318",
+      "room_name": "2-33-2号棟318号室",
+      "total": 78300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
     "20_347_0:000110903": {
       "access": [
@@ -413,6 +393,28 @@
       "room_name": "7-8-1号棟1806号室",
       "total": 177500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3690_room.html?JKSS=708011806"
+    },
+    "20_448_1:000030206": {
+      "access": [
+        "JR常磐線「亀有」駅 徒歩13～17分",
+        "JR常磐線「亀有」駅バス5分 徒歩2～4分",
+        "京成本線「青砥」駅 徒歩20～22分"
+      ],
+      "area": 49.0,
+      "commonfee": 6900,
+      "danchi_id": "20_448_1",
+      "danchi_name": "すまいる亀有",
+      "floor": 2,
+      "floor_all": 7,
+      "group": "東京23区:122",
+      "key": "20_448_1:000030206",
+      "layout": "2DK",
+      "place": "東京都葛飾区亀有1-10",
+      "rent": 108400,
+      "room_id": "000030206",
+      "room_name": "3号棟206号室",
+      "total": 115300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4481_room.html?JKSS=000030206"
     },
     "20_584_0:021100308": {
       "access": [

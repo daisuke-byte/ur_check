@@ -231,6 +231,11 @@
       "lon": 139.803864,
       "place": "東京都荒川区南千住4-9"
     },
+    "20_631_0": {
+      "lat": 35.713978,
+      "lon": 139.750977,
+      "place": "東京都文京区小石川1-17-1"
+    },
     "20_646_0": {
       "lat": 35.657471,
       "lon": 139.817337,
@@ -287,6 +292,69 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_117_0:000031406": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
+        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+      ],
+      "area": 43.0,
+      "commonfee": 4500,
+      "danchi_id": "20_117_0",
+      "danchi_name": "花畑",
+      "floor": 4,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_117_0:000031406",
+      "layout": "2DK",
+      "place": "東京都足立区花畑5",
+      "rent": 69100,
+      "room_id": "000031406",
+      "room_name": "31号棟406号室",
+      "total": 73600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000031406"
+    },
+    "20_117_0:000035405": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
+        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+      ],
+      "area": 37.0,
+      "commonfee": 4500,
+      "danchi_id": "20_117_0",
+      "danchi_name": "花畑",
+      "floor": 4,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_117_0:000035405",
+      "layout": "2DK",
+      "place": "東京都足立区花畑5",
+      "rent": 58800,
+      "room_id": "000035405",
+      "room_name": "35号棟405号室",
+      "total": 63300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000035405"
+    },
+    "20_225_0:228040508": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 33.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 5,
+      "floor_all": 11,
+      "group": "東京23区:119",
+      "key": "20_225_0:228040508",
+      "layout": "1DK",
+      "place": "東京都板橋区高島平2",
+      "rent": 68300,
+      "room_id": "228040508",
+      "room_name": "2-28-4号棟508号室",
+      "total": 72500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040508"
+    },
     "20_225_0:233020616": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -330,6 +398,28 @@
       "total": 104700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000030135"
     },
+    "20_350_0:000010607": {
+      "access": [
+        "都営大江戸線「光が丘」駅 徒歩5分",
+        "東武東上線「成増」駅バス9分 徒歩3分",
+        "東京メトロ有楽町線ほか「地下鉄成増」駅バス10分 徒歩3分"
+      ],
+      "area": 65.0,
+      "commonfee": 6600,
+      "danchi_id": "20_350_0",
+      "danchi_name": "光が丘パークタウン 公園南",
+      "floor": 6,
+      "floor_all": 14,
+      "group": "東京23区:120",
+      "key": "20_350_0:000010607",
+      "layout": "2LDK",
+      "place": "東京都練馬区光が丘5-6",
+      "rent": 168400,
+      "room_id": "000010607",
+      "room_name": "1号棟607号室",
+      "total": 175000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010607"
+    },
     "20_380_0:000010218": {
       "access": [
         "都営新宿線「一之江」駅 徒歩14分",
@@ -351,6 +441,27 @@
       "room_name": "1号棟218号室",
       "total": 92400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010218"
+    },
+    "20_631_0:000001304": {
+      "access": [
+        "都営三田線ほか「春日」駅 徒歩5分",
+        "東京メトロ丸ノ内線ほか「後楽園」駅 徒歩7分"
+      ],
+      "area": 37.0,
+      "commonfee": 5300,
+      "danchi_id": "20_631_0",
+      "danchi_name": "エルアージュ小石川",
+      "floor": 13,
+      "floor_all": 20,
+      "group": "東京23区:105",
+      "key": "20_631_0:000001304",
+      "layout": "1K",
+      "place": "東京都文京区小石川1-17-1",
+      "rent": 159800,
+      "room_id": "000001304",
+      "room_name": "1304号室",
+      "total": 165100,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6310_room.html?JKSS=000001304"
     },
     "20_674_0:000010307": {
       "access": [

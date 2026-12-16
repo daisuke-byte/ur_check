@@ -328,6 +328,28 @@
       "total": 78300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
+    "20_234_0:626010824": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 33.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 8,
+      "floor_all": 11,
+      "group": "東京23区:112",
+      "key": "20_234_0:626010824",
+      "layout": "1DK",
+      "place": "東京都世田谷区船橋6",
+      "rent": 88300,
+      "room_id": "626010824",
+      "room_name": "6-26-1号棟824号室",
+      "total": 91900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=626010824"
+    },
     "20_347_0:000110903": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～9分",
@@ -437,6 +459,27 @@
       "total": 151500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6000_room.html?JKSS=000021305"
     },
+    "20_671_0:000180103": {
+      "access": [
+        "京王線「芦花公園」駅 徒歩5～8分",
+        "京王線「千歳烏山」駅 徒歩6～9分"
+      ],
+      "area": 53.0,
+      "commonfee": 6300,
+      "danchi_id": "20_671_0",
+      "danchi_name": "芦花公園",
+      "floor": 1,
+      "floor_all": 14,
+      "group": "東京23区:112",
+      "key": "20_671_0:000180103",
+      "layout": "1LDK",
+      "place": "東京都世田谷区南烏山2-30",
+      "rent": 170300,
+      "room_id": "000180103",
+      "room_name": "18号棟103号室",
+      "total": 176600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000180103"
+    },
     "30_583_0:000040503": {
       "access": [
         "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
@@ -455,6 +498,25 @@
       "room_name": "4号棟503号室",
       "total": 193900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000040503"
+    },
+    "30_583_0:000090204": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
+      ],
+      "area": 78.0,
+      "commonfee": 8000,
+      "danchi_id": "30_583_0",
+      "danchi_name": "浦安マリナイースト２１海園の街",
+      "floor": 2,
+      "floor_all": 9,
+      "key": "30_583_0:000090204",
+      "layout": "3LDK",
+      "place": "千葉県浦安市明海3-2",
+      "rent": 177400,
+      "room_id": "000090204",
+      "room_name": "9号棟204号室",
+      "total": 185400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000090204"
     }
   }
 }

@@ -425,27 +425,6 @@
       "total": 167500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4760_room.html?JKSS=000100206"
     },
-    "20_600_0:000021305": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩6～7分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩16～17分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_600_0",
-      "danchi_name": "フレーシェル王子神谷",
-      "floor": 13,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_600_0:000021305",
-      "layout": "1LDK",
-      "place": "東京都北区豊島8-27",
-      "rent": 147300,
-      "room_id": "000021305",
-      "room_name": "2号棟1305号室",
-      "total": 151500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6000_room.html?JKSS=000021305"
-    },
     "20_642_0:000050506": {
       "access": [
         "東武大師線「大師前」駅 徒歩9～12分",
@@ -467,44 +446,6 @@
       "room_name": "5号棟506号室",
       "total": 125700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6420_room.html?JKSS=000050506"
-    },
-    "30_583_0:000040503": {
-      "access": [
-        "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
-      ],
-      "area": 79.0,
-      "commonfee": 8000,
-      "danchi_id": "30_583_0",
-      "danchi_name": "浦安マリナイースト２１海園の街",
-      "floor": 5,
-      "floor_all": 8,
-      "key": "30_583_0:000040503",
-      "layout": "3LDK",
-      "place": "千葉県浦安市明海3-2",
-      "rent": 185900,
-      "room_id": "000040503",
-      "room_name": "4号棟503号室",
-      "total": 193900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000040503"
-    },
-    "30_583_0:000090204": {
-      "access": [
-        "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
-      ],
-      "area": 78.0,
-      "commonfee": 8000,
-      "danchi_id": "30_583_0",
-      "danchi_name": "浦安マリナイースト２１海園の街",
-      "floor": 2,
-      "floor_all": 9,
-      "key": "30_583_0:000090204",
-      "layout": "3LDK",
-      "place": "千葉県浦安市明海3-2",
-      "rent": 177400,
-      "room_id": "000090204",
-      "room_name": "9号棟204号室",
-      "total": 185400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000090204"
     }
   }
 }

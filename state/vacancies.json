@@ -251,6 +251,11 @@
       "lon": 139.750977,
       "place": "東京都文京区小石川1-17-1"
     },
+    "20_642_0": {
+      "lat": 35.783394,
+      "lon": 139.779633,
+      "place": "東京都足立区西新井2-5"
+    },
     "20_646_0": {
       "lat": 35.657471,
       "lon": 139.817337,
@@ -307,6 +312,48 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_130_0:000015103": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
+        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
+        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
+      ],
+      "area": 39.0,
+      "commonfee": 3500,
+      "danchi_id": "20_130_0",
+      "danchi_name": "竹の塚第一",
+      "floor": 1,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_130_0:000015103",
+      "layout": "2DK",
+      "place": "東京都足立区竹の塚3-11",
+      "rent": 80500,
+      "room_id": "000015103",
+      "room_name": "15号棟103号室",
+      "total": 84000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000015103"
+    },
+    "20_160_0:000013106": {
+      "access": [
+        "東武伊勢崎線「西新井」駅 徒歩8～13分"
+      ],
+      "area": 40.0,
+      "commonfee": 4270,
+      "danchi_id": "20_160_0",
+      "danchi_name": "栗原",
+      "floor": 1,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_160_0:000013106",
+      "layout": "2DK",
+      "place": "東京都足立区栗原2-5",
+      "rent": 86600,
+      "room_id": "000013106",
+      "room_name": "13号棟106号室",
+      "total": 90870,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000013106"
+    },
     "20_225_0:233020318": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -327,28 +374,6 @@
       "room_name": "2-33-2号棟318号室",
       "total": 78300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
-    },
-    "20_234_0:626010824": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
-        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
-        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
-      ],
-      "area": 33.0,
-      "commonfee": 3600,
-      "danchi_id": "20_234_0",
-      "danchi_name": "希望ヶ丘",
-      "floor": 8,
-      "floor_all": 11,
-      "group": "東京23区:112",
-      "key": "20_234_0:626010824",
-      "layout": "1DK",
-      "place": "東京都世田谷区船橋6",
-      "rent": 88300,
-      "room_id": "626010824",
-      "room_name": "6-26-1号棟824号室",
-      "total": 91900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=626010824"
     },
     "20_347_0:000110903": {
       "access": [
@@ -458,6 +483,28 @@
       "room_name": "2号棟1305号室",
       "total": 151500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6000_room.html?JKSS=000021305"
+    },
+    "20_642_0:000050506": {
+      "access": [
+        "東武大師線「大師前」駅 徒歩9～12分",
+        "日暮里舎人ライナー「西新井大師西」駅 徒歩14～16分",
+        "東武伊勢崎線「西新井」駅 徒歩16～19分"
+      ],
+      "area": 53.0,
+      "commonfee": 6600,
+      "danchi_id": "20_642_0",
+      "danchi_name": "フレール西新井第二",
+      "floor": 5,
+      "floor_all": 8,
+      "group": "東京23区:121",
+      "key": "20_642_0:000050506",
+      "layout": "1LDK",
+      "place": "東京都足立区西新井2-5",
+      "rent": 119100,
+      "room_id": "000050506",
+      "room_name": "5号棟506号室",
+      "total": 125700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6420_room.html?JKSS=000050506"
     },
     "20_671_0:000180103": {
       "access": [

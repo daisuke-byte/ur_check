@@ -327,28 +327,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_130_0:000015103": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
-        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
-        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
-      ],
-      "area": 39.0,
-      "commonfee": 3500,
-      "danchi_id": "20_130_0",
-      "danchi_name": "竹の塚第一",
-      "floor": 1,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_130_0:000015103",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚3-11",
-      "rent": 80500,
-      "room_id": "000015103",
-      "room_name": "15号棟103号室",
-      "total": 84000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000015103"
-    },
     "20_164_0:000040406": {
       "access": [
         "JR常磐線「北千住」駅 徒歩5～7分",
@@ -413,49 +391,6 @@
       "total": 78300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
-    "20_232_0:000050503": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
-        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
-      ],
-      "area": 48.0,
-      "commonfee": 3300,
-      "danchi_id": "20_232_0",
-      "danchi_name": "豊島五丁目",
-      "floor": 5,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_232_0:000050503",
-      "layout": "2DK",
-      "place": "東京都北区豊島5-4",
-      "rent": 91600,
-      "room_id": "000050503",
-      "room_name": "5号棟503号室",
-      "total": 94900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503"
-    },
-    "20_350_0:000010607": {
-      "access": [
-        "都営大江戸線「光が丘」駅 徒歩5分",
-        "東武東上線「成増」駅バス9分 徒歩3分",
-        "東京メトロ有楽町線ほか「地下鉄成増」駅バス10分 徒歩3分"
-      ],
-      "area": 65.0,
-      "commonfee": 6600,
-      "danchi_id": "20_350_0",
-      "danchi_name": "光が丘パークタウン 公園南",
-      "floor": 6,
-      "floor_all": 14,
-      "group": "東京23区:120",
-      "key": "20_350_0:000010607",
-      "layout": "2LDK",
-      "place": "東京都練馬区光が丘5-6",
-      "rent": 168400,
-      "room_id": "000010607",
-      "room_name": "1号棟607号室",
-      "total": 175000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010607"
-    },
     "20_369_0:708011806": {
       "access": [
         "都営大江戸線「光が丘」駅 徒歩5～9分",
@@ -519,28 +454,6 @@
       "room_name": "D号棟404号室",
       "total": 174600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5780_room.html?JKSS=000D00404"
-    },
-    "20_642_0:000050506": {
-      "access": [
-        "東武大師線「大師前」駅 徒歩9～12分",
-        "日暮里舎人ライナー「西新井大師西」駅 徒歩14～16分",
-        "東武伊勢崎線「西新井」駅 徒歩16～19分"
-      ],
-      "area": 53.0,
-      "commonfee": 6600,
-      "danchi_id": "20_642_0",
-      "danchi_name": "フレール西新井第二",
-      "floor": 5,
-      "floor_all": 8,
-      "group": "東京23区:121",
-      "key": "20_642_0:000050506",
-      "layout": "1LDK",
-      "place": "東京都足立区西新井2-5",
-      "rent": 119100,
-      "room_id": "000050506",
-      "room_name": "5号棟506号室",
-      "total": 125700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6420_room.html?JKSS=000050506"
     },
     "20_671_0:000170208": {
       "access": [

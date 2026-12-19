@@ -352,6 +352,28 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_130_0:000012206": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
+        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
+        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
+      ],
+      "area": 40.0,
+      "commonfee": 3500,
+      "danchi_id": "20_130_0",
+      "danchi_name": "竹の塚第一",
+      "floor": 2,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_130_0:000012206",
+      "layout": "2DK",
+      "place": "東京都足立区竹の塚3-11",
+      "rent": 82500,
+      "room_id": "000012206",
+      "room_name": "12号棟206号室",
+      "total": 86000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
+    },
     "20_131_0:000004404": {
       "access": [
         "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
@@ -416,27 +438,6 @@
       "total": 158000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1920_room.html?JKSS=000070801"
     },
-    "20_225_0:226070717": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 7,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:226070717",
-      "layout": "2DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 98400,
-      "room_id": "226070717",
-      "room_name": "2-26-7号棟717号室",
-      "total": 102600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226070717"
-    },
     "20_225_0:228041115": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -478,6 +479,27 @@
       "room_name": "2-33-2号棟318号室",
       "total": 78300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
+    },
+    "20_225_0:310010402": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 46.0,
+      "commonfee": 3800,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 4,
+      "floor_all": 14,
+      "group": "東京23区:119",
+      "key": "20_225_0:310010402",
+      "layout": "1LDK",
+      "place": "東京都板橋区高島平2",
+      "rent": 104100,
+      "room_id": "310010402",
+      "room_name": "3-10-1号棟402号室",
+      "total": 107900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=310010402"
     },
     "20_234_0:701010611": {
       "access": [
@@ -565,28 +587,6 @@
       "total": 177500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3690_room.html?JKSS=708011806"
     },
-    "20_459_0:334010404": {
-      "access": [
-        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩3～4分",
-        "東武東上線「下赤塚」駅 徒歩6～7分",
-        "都営大江戸線「光が丘」駅 徒歩24～25分"
-      ],
-      "area": 67.0,
-      "commonfee": 6000,
-      "danchi_id": "20_459_0",
-      "danchi_name": "アーバンライフゆりの木通り東",
-      "floor": 4,
-      "floor_all": 5,
-      "group": "東京23区:119",
-      "key": "20_459_0:334010404",
-      "layout": "2LDK",
-      "place": "東京都練馬区田柄2-42",
-      "rent": 167400,
-      "room_id": "334010404",
-      "room_name": "3-34-1号棟404号室",
-      "total": 173400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4590_room.html?JKSS=334010404"
-    },
     "20_539_0:000000516": {
       "access": [
         "JR埼京線ほか「赤羽」駅 徒歩1分"
@@ -606,48 +606,6 @@
       "room_name": "516号室",
       "total": 151400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5390_room.html?JKSS=000000516"
-    },
-    "20_578_0:000D00404": {
-      "access": [
-        "京王線「千歳烏山」駅バス4分 徒歩2～4分",
-        "京王線「仙川」駅 徒歩15～18分"
-      ],
-      "area": 54.0,
-      "commonfee": 8100,
-      "danchi_id": "20_578_0",
-      "danchi_name": "シティコート世田谷給田",
-      "floor": 4,
-      "floor_all": 11,
-      "group": "東京23区:112",
-      "key": "20_578_0:000D00404",
-      "layout": "2DK",
-      "place": "東京都世田谷区給田5-8-5",
-      "rent": 166500,
-      "room_id": "000D00404",
-      "room_name": "D号棟404号室",
-      "total": 174600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5780_room.html?JKSS=000D00404"
-    },
-    "20_671_0:000170208": {
-      "access": [
-        "京王線「芦花公園」駅 徒歩5～8分",
-        "京王線「千歳烏山」駅 徒歩6～9分"
-      ],
-      "area": 50.0,
-      "commonfee": 6300,
-      "danchi_id": "20_671_0",
-      "danchi_name": "芦花公園",
-      "floor": 2,
-      "floor_all": 11,
-      "group": "東京23区:112",
-      "key": "20_671_0:000170208",
-      "layout": "1LDK",
-      "place": "東京都世田谷区南烏山2-30",
-      "rent": 170300,
-      "room_id": "000170208",
-      "room_name": "17号棟208号室",
-      "total": 176600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000170208"
     },
     "20_674_0:000020313": {
       "access": [

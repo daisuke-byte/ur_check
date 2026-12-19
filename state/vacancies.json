@@ -241,6 +241,11 @@
       "lon": 139.623764,
       "place": "東京都世田谷区船橋5-17"
     },
+    "20_559_0": {
+      "lat": 35.644039,
+      "lon": 139.631256,
+      "place": "東京都世田谷区桜丘1-2-20"
+    },
     "20_578_0": {
       "lat": 35.671482,
       "lon": 139.586853,
@@ -523,26 +528,6 @@
       "total": 121900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=701010611"
     },
-    "20_280_0:000010710": {
-      "access": [
-        "JR埼京線「北赤羽」駅 徒歩6～7分"
-      ],
-      "area": 48.0,
-      "commonfee": 4000,
-      "danchi_id": "20_280_0",
-      "danchi_name": "赤羽北二丁目",
-      "floor": 7,
-      "floor_all": 11,
-      "group": "東京23区:117",
-      "key": "20_280_0:000010710",
-      "layout": "1LDK",
-      "place": "東京都北区赤羽北2-15",
-      "rent": 118800,
-      "room_id": "000010710",
-      "room_name": "1号棟710号室",
-      "total": 122800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000010710"
-    },
     "20_296_0:000020507": {
       "access": [
         "京成本線「青砥」駅 徒歩11分",
@@ -565,28 +550,6 @@
       "total": 125300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
     },
-    "20_369_0:708011806": {
-      "access": [
-        "都営大江戸線「光が丘」駅 徒歩5～9分",
-        "東京メトロ有楽町線「地下鉄成増」駅バス9分 徒歩3～7分",
-        "東武東上線「成増」駅バス10分 徒歩3～7分"
-      ],
-      "area": 61.0,
-      "commonfee": 4700,
-      "danchi_id": "20_369_0",
-      "danchi_name": "光が丘パークタウン 大通り南",
-      "floor": 18,
-      "floor_all": 25,
-      "group": "東京23区:120",
-      "key": "20_369_0:708011806",
-      "layout": "2LDK",
-      "place": "東京都練馬区光が丘7-3",
-      "rent": 172800,
-      "room_id": "708011806",
-      "room_name": "7-8-1号棟1806号室",
-      "total": 177500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3690_room.html?JKSS=708011806"
-    },
     "20_539_0:000000516": {
       "access": [
         "JR埼京線ほか「赤羽」駅 徒歩1分"
@@ -606,6 +569,27 @@
       "room_name": "516号室",
       "total": 151400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5390_room.html?JKSS=000000516"
+    },
+    "20_559_0:000000114": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅 徒歩12分",
+        "小田急小田原線「経堂」駅 徒歩15分"
+      ],
+      "area": 40.0,
+      "commonfee": 8300,
+      "danchi_id": "20_559_0",
+      "danchi_name": "スクエアー世田谷桜丘",
+      "floor": 1,
+      "floor_all": 8,
+      "group": "東京23区:112",
+      "key": "20_559_0:000000114",
+      "layout": "1DK",
+      "place": "東京都世田谷区桜丘1-2-20",
+      "rent": 132300,
+      "room_id": "000000114",
+      "room_name": "114号室",
+      "total": 140600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5590_room.html?JKSS=000000114"
     },
     "20_674_0:000020313": {
       "access": [

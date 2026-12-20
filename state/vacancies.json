@@ -176,6 +176,11 @@
       "lon": 139.705093,
       "place": "東京都北区赤羽北2-22-10"
     },
+    "20_403_0": {
+      "lat": 35.754383,
+      "lon": 139.715408,
+      "place": "東京都板橋区加賀1-10-14"
+    },
     "20_404_0": {
       "lat": 35.717468,
       "lon": 139.818558,
@@ -508,6 +513,27 @@
       "total": 89900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010214"
     },
+    "20_403_0:000000402": {
+      "access": [
+        "都営三田線「板橋区役所前」駅 徒歩9分",
+        "JR埼京線「板橋」駅 徒歩15分 またはバス6分 徒歩3分"
+      ],
+      "area": 46.0,
+      "commonfee": 4000,
+      "danchi_id": "20_403_0",
+      "danchi_name": "グリーンプラザ加賀",
+      "floor": 4,
+      "floor_all": 9,
+      "group": "東京23区:119",
+      "key": "20_403_0:000000402",
+      "layout": "1LDK",
+      "place": "東京都板橋区加賀1-10-14",
+      "rent": 139400,
+      "room_id": "000000402",
+      "room_name": "402号室",
+      "total": 143400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402"
+    },
     "20_459_0:334010404": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩3～4分",
@@ -529,26 +555,6 @@
       "room_name": "3-34-1号棟404号室",
       "total": 173400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4590_room.html?JKSS=334010404"
-    },
-    "20_539_0:000000516": {
-      "access": [
-        "JR埼京線ほか「赤羽」駅 徒歩1分"
-      ],
-      "area": 40.0,
-      "commonfee": 4700,
-      "danchi_id": "20_539_0",
-      "danchi_name": "赤羽アボードⅡ",
-      "floor": 5,
-      "floor_all": 18,
-      "group": "東京23区:117",
-      "key": "20_539_0:000000516",
-      "layout": "1DK",
-      "place": "東京都北区赤羽西1-6-1",
-      "rent": 146700,
-      "room_id": "000000516",
-      "room_name": "516号室",
-      "total": 151400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5390_room.html?JKSS=000000516"
     },
     "20_559_0:000000114": {
       "access": [

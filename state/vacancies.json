@@ -548,48 +548,6 @@
       "total": 151400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5390_room.html?JKSS=000000516"
     },
-    "20_559_0:000000114": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅 徒歩12分",
-        "小田急小田原線「経堂」駅 徒歩15分"
-      ],
-      "area": 40.0,
-      "commonfee": 8300,
-      "danchi_id": "20_559_0",
-      "danchi_name": "スクエアー世田谷桜丘",
-      "floor": 1,
-      "floor_all": 8,
-      "group": "東京23区:112",
-      "key": "20_559_0:000000114",
-      "layout": "1DK",
-      "place": "東京都世田谷区桜丘1-2-20",
-      "rent": 132300,
-      "room_id": "000000114",
-      "room_name": "114号室",
-      "total": 140600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5590_room.html?JKSS=000000114"
-    },
-    "20_578_0:000D00404": {
-      "access": [
-        "京王線「千歳烏山」駅バス4分 徒歩2～4分",
-        "京王線「仙川」駅 徒歩15～18分"
-      ],
-      "area": 54.0,
-      "commonfee": 8100,
-      "danchi_id": "20_578_0",
-      "danchi_name": "シティコート世田谷給田",
-      "floor": 4,
-      "floor_all": 11,
-      "group": "東京23区:112",
-      "key": "20_578_0:000D00404",
-      "layout": "2DK",
-      "place": "東京都世田谷区給田5-8-5",
-      "rent": 166500,
-      "room_id": "000D00404",
-      "room_name": "D号棟404号室",
-      "total": 174600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5780_room.html?JKSS=000D00404"
-    },
     "20_642_0:000050506": {
       "access": [
         "東武大師線「大師前」駅 徒歩9～12分",

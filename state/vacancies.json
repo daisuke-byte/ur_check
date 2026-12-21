@@ -306,6 +306,11 @@
       "lon": 139.640366,
       "place": "東京都板橋区赤塚新町3-33"
     },
+    "20_692_0": {
+      "lat": 35.669842,
+      "lon": 139.607925,
+      "place": "東京都世田谷区南烏山2-34-14"
+    },
     "20_698_0": {
       "lat": 35.769588,
       "lon": 139.748123,
@@ -452,6 +457,50 @@
       "total": 107900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=310010402"
     },
+    "20_234_0:626010809": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 31.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 8,
+      "floor_all": 11,
+      "group": "東京23区:112",
+      "key": "20_234_0:626010809",
+      "layout": "1K",
+      "place": "東京都世田谷区船橋6",
+      "rent": 84600,
+      "room_id": "626010809",
+      "room_name": "6-26-1号棟809号室",
+      "total": 88200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=626010809"
+    },
+    "20_234_0:701010405": {
+      "access": [
+        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
+        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
+        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
+      ],
+      "area": 45.0,
+      "commonfee": 3600,
+      "danchi_id": "20_234_0",
+      "danchi_name": "希望ヶ丘",
+      "floor": 4,
+      "floor_all": 13,
+      "group": "東京23区:112",
+      "key": "20_234_0:701010405",
+      "layout": "1LDK",
+      "place": "東京都世田谷区船橋6",
+      "rent": 117300,
+      "room_id": "701010405",
+      "room_name": "7-1-1号棟405号室",
+      "total": 120900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=701010405"
+    },
     "20_241_0:000010821": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～8分",
@@ -559,6 +608,27 @@
       "room_name": "2号棟313号室",
       "total": 139900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6740_room.html?JKSS=000020313"
+    },
+    "20_692_0:000020601": {
+      "access": [
+        "京王線「芦花公園」駅 徒歩3分",
+        "京王線「千歳烏山」駅 徒歩10分"
+      ],
+      "area": 45.0,
+      "commonfee": 6700,
+      "danchi_id": "20_692_0",
+      "danchi_name": "アクティ芦花公園",
+      "floor": 6,
+      "floor_all": 12,
+      "group": "東京23区:112",
+      "key": "20_692_0:000020601",
+      "layout": "1K",
+      "place": "東京都世田谷区南烏山2-34-14",
+      "rent": 158000,
+      "room_id": "000020601",
+      "room_name": "2号棟601号室",
+      "total": 164700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6920_room.html?JKSS=000020601"
     },
     "20_698_0:000210305": {
       "access": [

@@ -461,28 +461,6 @@
       "total": 107900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=310010402"
     },
-    "20_234_0:626010809": {
-      "access": [
-        "小田急小田原線「千歳船橋」駅バス4～10分 徒歩1～3分",
-        "京王線「八幡山」駅バス5～8分 徒歩1～3分",
-        "小田急小田原線「千歳船橋」駅 徒歩16～20分"
-      ],
-      "area": 31.0,
-      "commonfee": 3600,
-      "danchi_id": "20_234_0",
-      "danchi_name": "希望ヶ丘",
-      "floor": 8,
-      "floor_all": 11,
-      "group": "東京23区:112",
-      "key": "20_234_0:626010809",
-      "layout": "1K",
-      "place": "東京都世田谷区船橋6",
-      "rent": 84600,
-      "room_id": "626010809",
-      "room_name": "6-26-1号棟809号室",
-      "total": 88200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2340_room.html?JKSS=626010809"
-    },
     "20_241_0:000010821": {
       "access": [
         "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～8分",
@@ -504,48 +482,6 @@
       "room_name": "1号棟821号室",
       "total": 108600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000010821"
-    },
-    "20_267_0:000060932": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_267_0",
-      "danchi_name": "王子五丁目",
-      "floor": 9,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_267_0:000060932",
-      "layout": "1LDK",
-      "place": "東京都北区王子5-2",
-      "rent": 109400,
-      "room_id": "000060932",
-      "room_name": "6号棟932号室",
-      "total": 113600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000060932"
-    },
-    "20_267_0:000061230": {
-      "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_267_0",
-      "danchi_name": "王子五丁目",
-      "floor": 12,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_267_0:000061230",
-      "layout": "1LDK",
-      "place": "東京都北区王子5-2",
-      "rent": 110100,
-      "room_id": "000061230",
-      "room_name": "6号棟1230号室",
-      "total": 114300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000061230"
     },
     "20_296_0:000020507": {
       "access": [
@@ -631,27 +567,6 @@
       "room_name": "1304号室",
       "total": 165100,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6310_room.html?JKSS=000001304"
-    },
-    "20_674_0:000020313": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス13分 徒歩1～2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩19～20分"
-      ],
-      "area": 60.0,
-      "commonfee": 7600,
-      "danchi_id": "20_674_0",
-      "danchi_name": "ハートアイランド新田一番街",
-      "floor": 3,
-      "floor_all": 14,
-      "group": "東京23区:121",
-      "key": "20_674_0:000020313",
-      "layout": "1LDK",
-      "place": "東京都足立区新田3",
-      "rent": 132300,
-      "room_id": "000020313",
-      "room_name": "2号棟313号室",
-      "total": 139900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6740_room.html?JKSS=000020313"
     },
     "20_692_0:000020601": {
       "access": [

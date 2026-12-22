@@ -451,27 +451,6 @@
       "total": 72800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520"
     },
-    "20_225_0:229010810": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 8,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:229010810",
-      "layout": "1LDK",
-      "place": "東京都板橋区高島平2",
-      "rent": 104700,
-      "room_id": "229010810",
-      "room_name": "2-29-1号棟810号室",
-      "total": 108900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=229010810"
-    },
     "20_225_0:233020318": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -535,28 +514,6 @@
       "room_name": "2号棟118号室",
       "total": 104700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2410_room.html?JKSS=000020118"
-    },
-    "20_296_0:000020507": {
-      "access": [
-        "京成本線「青砥」駅 徒歩11分",
-        "京成本線「青砥」駅バス3分 徒歩1～2分",
-        "京成押上線「青砥」駅 徒歩11分"
-      ],
-      "area": 69.0,
-      "commonfee": 4700,
-      "danchi_id": "20_296_0",
-      "danchi_name": "青戸第四",
-      "floor": 5,
-      "floor_all": 5,
-      "group": "東京23区:122",
-      "key": "20_296_0:000020507",
-      "layout": "3DK",
-      "place": "東京都葛飾区青戸4-25",
-      "rent": 120600,
-      "room_id": "000020507",
-      "room_name": "2号棟507号室",
-      "total": 125300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
     },
     "20_320_0:000020606": {
       "access": [
@@ -646,28 +603,6 @@
       "total": 96200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010211"
     },
-    "20_380_0:000010214": {
-      "access": [
-        "都営新宿線「一之江」駅 徒歩14分",
-        "JR総武線「新小岩」駅バス19分 徒歩3分",
-        "東京メトロ東西線「葛西」駅バス14分 徒歩3分"
-      ],
-      "area": 41.0,
-      "commonfee": 5000,
-      "danchi_id": "20_380_0",
-      "danchi_name": "エステート一之江（エステート松江）",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:123",
-      "key": "20_380_0:000010214",
-      "layout": "1DK",
-      "place": "東京都江戸川区松江7-26-1",
-      "rent": 84900,
-      "room_id": "000010214",
-      "room_name": "1号棟214号室",
-      "total": 89900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010214"
-    },
     "20_403_0:000000402": {
       "access": [
         "都営三田線「板橋区役所前」駅 徒歩9分",
@@ -752,27 +687,6 @@
       "room_name": "2号棟313号室",
       "total": 139900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6740_room.html?JKSS=000020313"
-    },
-    "20_698_0:000210305": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス12分 徒歩1～2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩19～21分"
-      ],
-      "area": 71.0,
-      "commonfee": 7800,
-      "danchi_id": "20_698_0",
-      "danchi_name": "ハートアイランド新田三番街",
-      "floor": 3,
-      "floor_all": 14,
-      "group": "東京23区:121",
-      "key": "20_698_0:000210305",
-      "layout": "2LDK",
-      "place": "東京都足立区新田3-35",
-      "rent": 156100,
-      "room_id": "000210305",
-      "room_name": "21号棟305号室",
-      "total": 163900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000210305"
     },
     "20_698_0:000210910": {
       "access": [

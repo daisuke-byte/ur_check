@@ -221,6 +221,11 @@
       "lon": 139.859055,
       "place": "東京都葛飾区東新小岩3-8"
     },
+    "20_525_0": {
+      "lat": 35.742489,
+      "lon": 139.589966,
+      "place": "東京都練馬区石神井台3-26"
+    },
     "20_532_0": {
       "lat": 35.774162,
       "lon": 139.784485,
@@ -346,6 +351,11 @@
       "lon": 139.920609,
       "place": "千葉県浦安市明海4-2"
     },
+    "30_513_0": {
+      "lat": 35.636204,
+      "lon": 139.919266,
+      "place": "千葉県浦安市高洲6-1"
+    },
     "30_583_0": {
       "lat": 35.639889,
       "lon": 139.919601,
@@ -357,6 +367,28 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_130_0:000032505": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
+        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
+        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
+      ],
+      "area": 40.0,
+      "commonfee": 3500,
+      "danchi_id": "20_130_0",
+      "danchi_name": "竹の塚第一",
+      "floor": 5,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_130_0:000032505",
+      "layout": "2DK",
+      "place": "東京都足立区竹の塚3-11",
+      "rent": 73800,
+      "room_id": "000032505",
+      "room_name": "32号棟505号室",
+      "total": 77300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000032505"
+    },
     "20_131_0:000004404": {
       "access": [
         "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
@@ -461,6 +493,27 @@
       "total": 107900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=310010402"
     },
+    "20_267_0:000060239": {
+      "access": [
+        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
+        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
+      ],
+      "area": 48.0,
+      "commonfee": 4200,
+      "danchi_id": "20_267_0",
+      "danchi_name": "王子五丁目",
+      "floor": 2,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_267_0:000060239",
+      "layout": "1LDK",
+      "place": "東京都北区王子5-2",
+      "rent": 116700,
+      "room_id": "000060239",
+      "room_name": "6号棟239号室",
+      "total": 120900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000060239"
+    },
     "20_296_0:000020507": {
       "access": [
         "京成本線「青砥」駅 徒歩11分",
@@ -482,6 +535,72 @@
       "room_name": "2号棟507号室",
       "total": 125300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2960_room.html?JKSS=000020507"
+    },
+    "20_320_0:000020606": {
+      "access": [
+        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
+        "ゆりかもめ「豊洲」駅 徒歩9～12分",
+        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
+      ],
+      "area": 54.0,
+      "commonfee": 6700,
+      "danchi_id": "20_320_0",
+      "danchi_name": "豊洲四丁目",
+      "floor": 6,
+      "floor_all": 12,
+      "group": "東京23区:108",
+      "key": "20_320_0:000020606",
+      "layout": "1LDK",
+      "place": "東京都江東区豊洲4-10",
+      "rent": 156900,
+      "room_id": "000020606",
+      "room_name": "2号棟606号室",
+      "total": 163600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000020606"
+    },
+    "20_350_0:000010807": {
+      "access": [
+        "都営大江戸線「光が丘」駅 徒歩5分",
+        "東武東上線「成増」駅バス9分 徒歩3分",
+        "東京メトロ有楽町線ほか「地下鉄成増」駅バス10分 徒歩3分"
+      ],
+      "area": 65.0,
+      "commonfee": 6600,
+      "danchi_id": "20_350_0",
+      "danchi_name": "光が丘パークタウン 公園南",
+      "floor": 8,
+      "floor_all": 14,
+      "group": "東京23区:120",
+      "key": "20_350_0:000010807",
+      "layout": "2LDK",
+      "place": "東京都練馬区光が丘5-6",
+      "rent": 168400,
+      "room_id": "000010807",
+      "room_name": "1号棟807号室",
+      "total": 175000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010807"
+    },
+    "20_350_0:000010906": {
+      "access": [
+        "都営大江戸線「光が丘」駅 徒歩5分",
+        "東武東上線「成増」駅バス9分 徒歩3分",
+        "東京メトロ有楽町線ほか「地下鉄成増」駅バス10分 徒歩3分"
+      ],
+      "area": 65.0,
+      "commonfee": 6600,
+      "danchi_id": "20_350_0",
+      "danchi_name": "光が丘パークタウン 公園南",
+      "floor": 9,
+      "floor_all": 14,
+      "group": "東京23区:120",
+      "key": "20_350_0:000010906",
+      "layout": "2LDK",
+      "place": "東京都練馬区光が丘5-6",
+      "rent": 168400,
+      "room_id": "000010906",
+      "room_name": "1号棟906号室",
+      "total": 175000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010906"
     },
     "20_403_0:000000402": {
       "access": [
@@ -525,6 +644,28 @@
       "total": 138800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4911_room.html?JKSS=000230102"
     },
+    "20_525_0:000060404": {
+      "access": [
+        "西武池袋線「大泉学園」駅 徒歩15～19分",
+        "西武池袋線「大泉学園」駅バス4分 徒歩6～9分",
+        "西武池袋線「石神井公園」駅 徒歩18～21分"
+      ],
+      "area": 56.0,
+      "commonfee": 9900,
+      "danchi_id": "20_525_0",
+      "danchi_name": "パークサイド石神井",
+      "floor": 4,
+      "floor_all": 11,
+      "group": "東京23区:120",
+      "key": "20_525_0:000060404",
+      "layout": "1LDK",
+      "place": "東京都練馬区石神井台3-26",
+      "rent": 141500,
+      "room_id": "000060404",
+      "room_name": "6号棟404号室",
+      "total": 151400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000060404"
+    },
     "20_559_0:000000114": {
       "access": [
         "小田急小田原線「千歳船橋」駅 徒歩12分",
@@ -545,27 +686,6 @@
       "room_name": "114号室",
       "total": 140600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5590_room.html?JKSS=000000114"
-    },
-    "20_631_0:000001304": {
-      "access": [
-        "都営三田線ほか「春日」駅 徒歩5分",
-        "東京メトロ丸ノ内線ほか「後楽園」駅 徒歩7分"
-      ],
-      "area": 37.0,
-      "commonfee": 5300,
-      "danchi_id": "20_631_0",
-      "danchi_name": "エルアージュ小石川",
-      "floor": 13,
-      "floor_all": 20,
-      "group": "東京23区:105",
-      "key": "20_631_0:000001304",
-      "layout": "1K",
-      "place": "東京都文京区小石川1-17-1",
-      "rent": 159800,
-      "room_id": "000001304",
-      "room_name": "1304号室",
-      "total": 165100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6310_room.html?JKSS=000001304"
     },
     "20_692_0:000020601": {
       "access": [
@@ -627,6 +747,25 @@
       "room_name": "11号棟2601号室",
       "total": 173500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5120_room.html?JKSS=000112601"
+    },
+    "30_513_0:000070403": {
+      "access": [
+        "JR京葉線「新浦安」駅 バス7分 徒歩5～7分"
+      ],
+      "area": 53.0,
+      "commonfee": 7000,
+      "danchi_id": "30_513_0",
+      "danchi_name": "浦安マリナイースト２１潮音の街",
+      "floor": 4,
+      "floor_all": 14,
+      "key": "30_513_0:000070403",
+      "layout": "1LDK",
+      "place": "千葉県浦安市高洲6-1",
+      "rent": 128200,
+      "room_id": "000070403",
+      "room_name": "7号棟403号室",
+      "total": 135200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5130_room.html?JKSS=000070403"
     }
   }
 }

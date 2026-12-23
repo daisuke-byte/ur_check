@@ -666,25 +666,6 @@
       "total": 134300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000210910"
     },
-    "30_513_0:000070403": {
-      "access": [
-        "JR京葉線「新浦安」駅 バス7分 徒歩5～7分"
-      ],
-      "area": 53.0,
-      "commonfee": 7000,
-      "danchi_id": "30_513_0",
-      "danchi_name": "浦安マリナイースト２１潮音の街",
-      "floor": 4,
-      "floor_all": 14,
-      "key": "30_513_0:000070403",
-      "layout": "1LDK",
-      "place": "千葉県浦安市高洲6-1",
-      "rent": 128200,
-      "room_id": "000070403",
-      "room_name": "7号棟403号室",
-      "total": 135200,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5130_room.html?JKSS=000070403"
-    },
     "30_583_0:000090204": {
       "access": [
         "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"

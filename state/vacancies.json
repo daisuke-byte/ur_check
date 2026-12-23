@@ -493,28 +493,6 @@
       "total": 94900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503"
     },
-    "20_320_0:000040902": {
-      "access": [
-        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
-        "ゆりかもめ「豊洲」駅 徒歩9～12分",
-        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
-      ],
-      "area": 60.0,
-      "commonfee": 6700,
-      "danchi_id": "20_320_0",
-      "danchi_name": "豊洲四丁目",
-      "floor": 9,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_320_0:000040902",
-      "layout": "1LDK",
-      "place": "東京都江東区豊洲4-10",
-      "rent": 179800,
-      "room_id": "000040902",
-      "room_name": "4号棟902号室",
-      "total": 186500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040902"
-    },
     "20_350_0:000010807": {
       "access": [
         "都営大江戸線「光が丘」駅 徒歩5分",

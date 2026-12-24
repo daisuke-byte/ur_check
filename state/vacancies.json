@@ -493,6 +493,28 @@
       "total": 94900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503"
     },
+    "20_320_0:000010504": {
+      "access": [
+        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
+        "ゆりかもめ「豊洲」駅 徒歩9～12分",
+        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
+      ],
+      "area": 54.0,
+      "commonfee": 6700,
+      "danchi_id": "20_320_0",
+      "danchi_name": "豊洲四丁目",
+      "floor": 5,
+      "floor_all": 12,
+      "group": "東京23区:108",
+      "key": "20_320_0:000010504",
+      "layout": "1LDK",
+      "place": "東京都江東区豊洲4-10",
+      "rent": 167500,
+      "room_id": "000010504",
+      "room_name": "1号棟504号室",
+      "total": 174200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000010504"
+    },
     "20_350_0:000010807": {
       "access": [
         "都営大江戸線「光が丘」駅 徒歩5分",
@@ -644,6 +666,27 @@
       "room_name": "114号室",
       "total": 140600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5590_room.html?JKSS=000000114"
+    },
+    "20_671_0:000180103": {
+      "access": [
+        "京王線「芦花公園」駅 徒歩5～8分",
+        "京王線「千歳烏山」駅 徒歩6～9分"
+      ],
+      "area": 53.0,
+      "commonfee": 6300,
+      "danchi_id": "20_671_0",
+      "danchi_name": "芦花公園",
+      "floor": 1,
+      "floor_all": 14,
+      "group": "東京23区:112",
+      "key": "20_671_0:000180103",
+      "layout": "1LDK",
+      "place": "東京都世田谷区南烏山2-30",
+      "rent": 170300,
+      "room_id": "000180103",
+      "room_name": "18号棟103号室",
+      "total": 176600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000180103"
     },
     "20_698_0:000210910": {
       "access": [

@@ -367,28 +367,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_130_0:000012206": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
-        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
-        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
-      ],
-      "area": 40.0,
-      "commonfee": 3500,
-      "danchi_id": "20_130_0",
-      "danchi_name": "竹の塚第一",
-      "floor": 2,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_130_0:000012206",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚3-11",
-      "rent": 82500,
-      "room_id": "000012206",
-      "room_name": "12号棟206号室",
-      "total": 86000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
-    },
     "20_131_0:000012305": {
       "access": [
         "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
@@ -450,6 +428,27 @@
       "room_name": "1号棟536号室",
       "total": 116200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000010536"
+    },
+    "20_225_0:228040520": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 33.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 5,
+      "floor_all": 11,
+      "group": "東京23区:119",
+      "key": "20_225_0:228040520",
+      "layout": "1DK",
+      "place": "東京都板橋区高島平2",
+      "rent": 68600,
+      "room_id": "228040520",
+      "room_name": "2-28-4号棟520号室",
+      "total": 72800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520"
     },
     "20_225_0:233020318": {
       "access": [
@@ -621,25 +620,6 @@
       "room_name": "18号棟103号室",
       "total": 176600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000180103"
-    },
-    "30_583_0:000090204": {
-      "access": [
-        "JR京葉線「新浦安」駅 徒歩25～29分 又はバス10分 徒歩2～4分"
-      ],
-      "area": 78.0,
-      "commonfee": 8000,
-      "danchi_id": "30_583_0",
-      "danchi_name": "浦安マリナイースト２１海園の街",
-      "floor": 2,
-      "floor_all": 9,
-      "key": "30_583_0:000090204",
-      "layout": "3LDK",
-      "place": "千葉県浦安市明海3-2",
-      "rent": 177400,
-      "room_id": "000090204",
-      "room_name": "9号棟204号室",
-      "total": 185400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5830_room.html?JKSS=000090204"
     }
   }
 }

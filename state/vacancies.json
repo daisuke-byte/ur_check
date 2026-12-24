@@ -367,26 +367,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_131_0:000012305": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分"
-      ],
-      "area": 39.0,
-      "commonfee": 4800,
-      "danchi_id": "20_131_0",
-      "danchi_name": "竹の塚第二",
-      "floor": 3,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_131_0:000012305",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚1-5",
-      "rent": 78600,
-      "room_id": "000012305",
-      "room_name": "12号棟305号室",
-      "total": 83400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000012305"
-    },
     "20_160_0:000004401": {
       "access": [
         "東武伊勢崎線「西新井」駅 徒歩8～13分"
@@ -513,49 +493,27 @@
       "total": 98700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011"
     },
-    "20_350_0:000010906": {
+    "20_320_0:000040307": {
       "access": [
-        "都営大江戸線「光が丘」駅 徒歩5分",
-        "東武東上線「成増」駅バス9分 徒歩3分",
-        "東京メトロ有楽町線ほか「地下鉄成増」駅バス10分 徒歩3分"
+        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
+        "ゆりかもめ「豊洲」駅 徒歩9～12分",
+        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
       ],
-      "area": 65.0,
-      "commonfee": 6600,
-      "danchi_id": "20_350_0",
-      "danchi_name": "光が丘パークタウン 公園南",
-      "floor": 9,
+      "area": 60.0,
+      "commonfee": 6700,
+      "danchi_id": "20_320_0",
+      "danchi_name": "豊洲四丁目",
+      "floor": 3,
       "floor_all": 14,
-      "group": "東京23区:120",
-      "key": "20_350_0:000010906",
-      "layout": "2LDK",
-      "place": "東京都練馬区光が丘5-6",
-      "rent": 168400,
-      "room_id": "000010906",
-      "room_name": "1号棟906号室",
-      "total": 175000,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3500_room.html?JKSS=000010906"
-    },
-    "20_369_0:708012507": {
-      "access": [
-        "都営大江戸線「光が丘」駅 徒歩5～9分",
-        "東京メトロ有楽町線「地下鉄成増」駅バス9分 徒歩3～7分",
-        "東武東上線「成増」駅バス10分 徒歩3～7分"
-      ],
-      "area": 61.0,
-      "commonfee": 4700,
-      "danchi_id": "20_369_0",
-      "danchi_name": "光が丘パークタウン 大通り南",
-      "floor": 25,
-      "floor_all": 25,
-      "group": "東京23区:120",
-      "key": "20_369_0:708012507",
-      "layout": "3DK",
-      "place": "東京都練馬区光が丘7-3",
-      "rent": 173400,
-      "room_id": "708012507",
-      "room_name": "7-8-1号棟2507号室",
-      "total": 178100,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3690_room.html?JKSS=708012507"
+      "group": "東京23区:108",
+      "key": "20_320_0:000040307",
+      "layout": "1LDK",
+      "place": "東京都江東区豊洲4-10",
+      "rent": 179700,
+      "room_id": "000040307",
+      "room_name": "4号棟307号室",
+      "total": 186400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040307"
     },
     "20_403_0:000000402": {
       "access": [

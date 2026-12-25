@@ -428,27 +428,6 @@
       "total": 86470,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000004401"
     },
-    "20_225_0:226030938": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 9,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:226030938",
-      "layout": "2DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 95300,
-      "room_id": "226030938",
-      "room_name": "2-26-3号棟938号室",
-      "total": 99500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226030938"
-    },
     "20_225_0:226070107": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -615,28 +594,6 @@
       "room_name": "1号棟830号室",
       "total": 120900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000010830"
-    },
-    "20_347_0:000110409": {
-      "access": [
-        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～9分",
-        "東武東上線「下赤塚」駅 徒歩9～12分",
-        "都営大江戸線「光が丘」駅 徒歩23～25分"
-      ],
-      "area": 61.0,
-      "commonfee": 6200,
-      "danchi_id": "20_347_0",
-      "danchi_name": "光が丘パークタウン ゆりの木通り北",
-      "floor": 4,
-      "floor_all": 9,
-      "group": "東京23区:119",
-      "key": "20_347_0:000110409",
-      "layout": "3DK",
-      "place": "東京都板橋区赤塚新町3-32",
-      "rent": 142500,
-      "room_id": "000110409",
-      "room_name": "11号棟409号室",
-      "total": 148700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3470_room.html?JKSS=000110409"
     },
     "20_347_0:000110413": {
       "access": [
@@ -824,27 +781,6 @@
       "room_name": "915号室",
       "total": 168700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5320_room.html?JKSS=000000915"
-    },
-    "20_712_0:000321009": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス12分 徒歩2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩22～23分"
-      ],
-      "area": 69.0,
-      "commonfee": 6900,
-      "danchi_id": "20_712_0",
-      "danchi_name": "ハートアイランド新田四番街",
-      "floor": 10,
-      "floor_all": 14,
-      "group": "東京23区:121",
-      "key": "20_712_0:000321009",
-      "layout": "2LDK",
-      "place": "東京都足立区新田3-35",
-      "rent": 151800,
-      "room_id": "000321009",
-      "room_name": "32号棟1009号室",
-      "total": 158700,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009"
     }
   }
 }

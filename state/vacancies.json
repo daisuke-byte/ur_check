@@ -166,6 +166,11 @@
       "lon": 139.624969,
       "place": "東京都練馬区光が丘7-3"
     },
+    "20_373_0": {
+      "lat": 35.751446,
+      "lon": 139.836655,
+      "place": "東京都葛飾区東堀切2-21-10"
+    },
     "20_380_0": {
       "lat": 35.691376,
       "lon": 139.874756,
@@ -341,6 +346,16 @@
       "lon": 139.779877,
       "place": "東京都足立区西新井3-16"
     },
+    "20_708_0": {
+      "lat": 35.717129,
+      "lon": 139.816956,
+      "place": "東京都墨田区京島1-1-2"
+    },
+    "20_712_0": {
+      "lat": 35.769588,
+      "lon": 139.748123,
+      "place": "東京都足立区新田3-35"
+    },
     "20_713_0": {
       "lat": 35.696812,
       "lon": 139.625595,
@@ -367,6 +382,27 @@
     "東京23区"
   ],
   "vacancies": {
+    "20_117_0:000074403": {
+      "access": [
+        "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分",
+        "東武伊勢崎線「谷塚」駅 徒歩17～24分"
+      ],
+      "area": 37.0,
+      "commonfee": 4500,
+      "danchi_id": "20_117_0",
+      "danchi_name": "花畑",
+      "floor": 4,
+      "floor_all": 5,
+      "group": "東京23区:121",
+      "key": "20_117_0:000074403",
+      "layout": "2DK",
+      "place": "東京都足立区花畑5",
+      "rent": 58200,
+      "room_id": "000074403",
+      "room_name": "74号棟403号室",
+      "total": 62700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000074403"
+    },
     "20_160_0:000004401": {
       "access": [
         "東武伊勢崎線「西新井」駅 徒歩8～13分"
@@ -429,6 +465,27 @@
       "room_name": "2-28-4号棟520号室",
       "total": 72800,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520"
+    },
+    "20_225_0:228041112": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 33.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 11,
+      "floor_all": 11,
+      "group": "東京23区:119",
+      "key": "20_225_0:228041112",
+      "layout": "1DK",
+      "place": "東京都板橋区高島平2",
+      "rent": 69500,
+      "room_id": "228041112",
+      "room_name": "2-28-4号棟1112号室",
+      "total": 73700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112"
     },
     "20_225_0:233020318": {
       "access": [
@@ -493,6 +550,89 @@
       "total": 98700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011"
     },
+    "20_232_0:000011138": {
+      "access": [
+        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
+        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
+      ],
+      "area": 48.0,
+      "commonfee": 3300,
+      "danchi_id": "20_232_0",
+      "danchi_name": "豊島五丁目",
+      "floor": 11,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_232_0:000011138",
+      "layout": "2DK",
+      "place": "東京都北区豊島5-4",
+      "rent": 93500,
+      "room_id": "000011138",
+      "room_name": "1号棟1138号室",
+      "total": 96800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000011138"
+    },
+    "20_267_0:000020642": {
+      "access": [
+        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
+        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
+      ],
+      "area": 48.0,
+      "commonfee": 4200,
+      "danchi_id": "20_267_0",
+      "danchi_name": "王子五丁目",
+      "floor": 6,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_267_0:000020642",
+      "layout": "1LDK",
+      "place": "東京都北区王子5-2",
+      "rent": 117400,
+      "room_id": "000020642",
+      "room_name": "2号棟642号室",
+      "total": 121600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000020642"
+    },
+    "20_280_0:000010830": {
+      "access": [
+        "JR埼京線「北赤羽」駅 徒歩6～7分"
+      ],
+      "area": 48.0,
+      "commonfee": 4000,
+      "danchi_id": "20_280_0",
+      "danchi_name": "赤羽北二丁目",
+      "floor": 8,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_280_0:000010830",
+      "layout": "1LDK",
+      "place": "東京都北区赤羽北2-15",
+      "rent": 116900,
+      "room_id": "000010830",
+      "room_name": "1号棟830号室",
+      "total": 120900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000010830"
+    },
+    "20_308_0:000020308": {
+      "access": [
+        "JR埼京線「赤羽」駅 徒歩6～7分",
+        "東京メトロ南北線「志茂」駅 徒歩9～10分"
+      ],
+      "area": 54.0,
+      "commonfee": 2800,
+      "danchi_id": "20_308_0",
+      "danchi_name": "赤羽南一丁目",
+      "floor": 3,
+      "floor_all": 8,
+      "group": "東京23区:117",
+      "key": "20_308_0:000020308",
+      "layout": "1LDK",
+      "place": "東京都北区赤羽南1-16",
+      "rent": 138600,
+      "room_id": "000020308",
+      "room_name": "2号棟308号室",
+      "total": 141400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3080_room.html?JKSS=000020308"
+    },
     "20_320_0:000040307": {
       "access": [
         "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
@@ -515,6 +655,112 @@
       "total": 186400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040307"
     },
+    "20_347_0:000110409": {
+      "access": [
+        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～9分",
+        "東武東上線「下赤塚」駅 徒歩9～12分",
+        "都営大江戸線「光が丘」駅 徒歩23～25分"
+      ],
+      "area": 61.0,
+      "commonfee": 6200,
+      "danchi_id": "20_347_0",
+      "danchi_name": "光が丘パークタウン ゆりの木通り北",
+      "floor": 4,
+      "floor_all": 9,
+      "group": "東京23区:119",
+      "key": "20_347_0:000110409",
+      "layout": "3DK",
+      "place": "東京都板橋区赤塚新町3-32",
+      "rent": 142500,
+      "room_id": "000110409",
+      "room_name": "11号棟409号室",
+      "total": 148700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3470_room.html?JKSS=000110409"
+    },
+    "20_347_0:000110413": {
+      "access": [
+        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～9分",
+        "東武東上線「下赤塚」駅 徒歩9～12分",
+        "都営大江戸線「光が丘」駅 徒歩23～25分"
+      ],
+      "area": 63.0,
+      "commonfee": 6200,
+      "danchi_id": "20_347_0",
+      "danchi_name": "光が丘パークタウン ゆりの木通り北",
+      "floor": 4,
+      "floor_all": 9,
+      "group": "東京23区:119",
+      "key": "20_347_0:000110413",
+      "layout": "3DK",
+      "place": "東京都板橋区赤塚新町3-32",
+      "rent": 146700,
+      "room_id": "000110413",
+      "room_name": "11号棟413号室",
+      "total": 152900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3470_room.html?JKSS=000110413"
+    },
+    "20_347_0:000110703": {
+      "access": [
+        "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩6～9分",
+        "東武東上線「下赤塚」駅 徒歩9～12分",
+        "都営大江戸線「光が丘」駅 徒歩23～25分"
+      ],
+      "area": 61.0,
+      "commonfee": 6200,
+      "danchi_id": "20_347_0",
+      "danchi_name": "光が丘パークタウン ゆりの木通り北",
+      "floor": 7,
+      "floor_all": 9,
+      "group": "東京23区:119",
+      "key": "20_347_0:000110703",
+      "layout": "2LDK",
+      "place": "東京都板橋区赤塚新町3-32",
+      "rent": 143600,
+      "room_id": "000110703",
+      "room_name": "11号棟703号室",
+      "total": 149800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3470_room.html?JKSS=000110703"
+    },
+    "20_373_0:000000401": {
+      "access": [
+        "京成本線「お花茶屋」駅 徒歩9分"
+      ],
+      "area": 67.0,
+      "commonfee": 5500,
+      "danchi_id": "20_373_0",
+      "danchi_name": "エステート東堀切",
+      "floor": 4,
+      "floor_all": 5,
+      "group": "東京23区:122",
+      "key": "20_373_0:000000401",
+      "layout": "3DK",
+      "place": "東京都葛飾区東堀切2-21-10",
+      "rent": 116400,
+      "room_id": "000000401",
+      "room_name": "401号室",
+      "total": 121900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3730_room.html?JKSS=000000401"
+    },
+    "20_401_0:000001405": {
+      "access": [
+        "JR埼京線「北赤羽」駅 徒歩5分"
+      ],
+      "area": 48.0,
+      "commonfee": 4600,
+      "danchi_id": "20_401_0",
+      "danchi_name": "赤羽北二丁目ハイツ",
+      "floor": 14,
+      "floor_all": 14,
+      "group": "東京23区:117",
+      "key": "20_401_0:000001405",
+      "layout": "1LDK",
+      "place": "東京都北区赤羽北2-22-10",
+      "rent": 129500,
+      "room_id": "000001405",
+      "room_name": "1405号室",
+      "total": 134100,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4010_room.html?JKSS=000001405"
+    },
     "20_403_0:000000402": {
       "access": [
         "都営三田線「板橋区役所前」駅 徒歩9分",
@@ -535,6 +781,27 @@
       "room_name": "402号室",
       "total": 143400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402"
+    },
+    "20_404_0:000000412": {
+      "access": [
+        "京成押上線「京成曳舟」駅 徒歩2分",
+        "東武伊勢崎線・東武亀戸線「曳舟」駅 徒歩3分"
+      ],
+      "area": 36.0,
+      "commonfee": 3500,
+      "danchi_id": "20_404_0",
+      "danchi_name": "曳舟駅前プラザ",
+      "floor": 4,
+      "floor_all": 14,
+      "group": "東京23区:107",
+      "key": "20_404_0:000000412",
+      "layout": "1DK",
+      "place": "東京都墨田区京島1-38-1",
+      "rent": 105700,
+      "room_id": "000000412",
+      "room_name": "412号室",
+      "total": 109200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4040_room.html?JKSS=000000412"
     },
     "20_525_0:000060404": {
       "access": [
@@ -558,6 +825,26 @@
       "total": 151400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000060404"
     },
+    "20_532_0:000000915": {
+      "access": [
+        "東武伊勢崎線（東京メトロ日比谷線直通）・東武大師線「西新井」駅 徒歩9分"
+      ],
+      "area": 71.0,
+      "commonfee": 4200,
+      "danchi_id": "20_532_0",
+      "danchi_name": "アーバンライフ西新井",
+      "floor": 9,
+      "floor_all": 11,
+      "group": "東京23区:121",
+      "key": "20_532_0:000000915",
+      "layout": "3LDK",
+      "place": "東京都足立区西新井栄町3-1-1",
+      "rent": 164500,
+      "room_id": "000000915",
+      "room_name": "915号室",
+      "total": 168700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5320_room.html?JKSS=000000915"
+    },
     "20_671_0:000180103": {
       "access": [
         "京王線「芦花公園」駅 徒歩5～8分",
@@ -578,6 +865,69 @@
       "room_name": "18号棟103号室",
       "total": 176600,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6710_room.html?JKSS=000180103"
+    },
+    "20_698_0:000220905": {
+      "access": [
+        "JR京浜東北・根岸線「王子」駅バス12分 徒歩1～2分",
+        "東京メトロ南北線「王子神谷」駅 徒歩19～21分"
+      ],
+      "area": 76.0,
+      "commonfee": 7800,
+      "danchi_id": "20_698_0",
+      "danchi_name": "ハートアイランド新田三番街",
+      "floor": 9,
+      "floor_all": 11,
+      "group": "東京23区:121",
+      "key": "20_698_0:000220905",
+      "layout": "3LDK",
+      "place": "東京都足立区新田3-35",
+      "rent": 155000,
+      "room_id": "000220905",
+      "room_name": "22号棟905号室",
+      "total": 162800,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000220905"
+    },
+    "20_708_0:000002508": {
+      "access": [
+        "東武伊勢崎線・東武亀戸線「曳舟」駅 徒歩3分",
+        "京成押上線「京成曳舟」駅 徒歩3分"
+      ],
+      "area": 51.0,
+      "commonfee": 5900,
+      "danchi_id": "20_708_0",
+      "danchi_name": "イーストコア曳舟二番館",
+      "floor": 25,
+      "floor_all": 41,
+      "group": "東京23区:107",
+      "key": "20_708_0:000002508",
+      "layout": "1K",
+      "place": "東京都墨田区京島1-1-2",
+      "rent": 190400,
+      "room_id": "000002508",
+      "room_name": "2508号室",
+      "total": 196300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7080_room.html?JKSS=000002508"
+    },
+    "20_712_0:000321009": {
+      "access": [
+        "JR京浜東北・根岸線「王子」駅バス12分 徒歩2分",
+        "東京メトロ南北線「王子神谷」駅 徒歩22～23分"
+      ],
+      "area": 69.0,
+      "commonfee": 6900,
+      "danchi_id": "20_712_0",
+      "danchi_name": "ハートアイランド新田四番街",
+      "floor": 10,
+      "floor_all": 14,
+      "group": "東京23区:121",
+      "key": "20_712_0:000321009",
+      "layout": "2LDK",
+      "place": "東京都足立区新田3-35",
+      "rent": 151800,
+      "room_id": "000321009",
+      "room_name": "32号棟1009号室",
+      "total": 158700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009"
     }
   }
 }

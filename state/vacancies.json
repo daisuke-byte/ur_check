@@ -444,27 +444,6 @@
       "total": 105500,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226070107"
     },
-    "20_225_0:228040520": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 5,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:228040520",
-      "layout": "1DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 68600,
-      "room_id": "228040520",
-      "room_name": "2-28-4号棟520号室",
-      "total": 72800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520"
-    },
     "20_225_0:228041112": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -570,27 +549,6 @@
       "total": 98700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011"
     },
-    "20_232_0:000011138": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
-        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
-      ],
-      "area": 48.0,
-      "commonfee": 3300,
-      "danchi_id": "20_232_0",
-      "danchi_name": "豊島五丁目",
-      "floor": 11,
-      "floor_all": 14,
-      "group": "東京23区:117",
-      "key": "20_232_0:000011138",
-      "layout": "2DK",
-      "place": "東京都北区豊島5-4",
-      "rent": 93500,
-      "room_id": "000011138",
-      "room_name": "1号棟1138号室",
-      "total": 96800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000011138"
-    },
     "20_267_0:000020642": {
       "access": [
         "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
@@ -631,28 +589,6 @@
       "room_name": "1号棟830号室",
       "total": 120900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2800_room.html?JKSS=000010830"
-    },
-    "20_320_0:000040307": {
-      "access": [
-        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
-        "ゆりかもめ「豊洲」駅 徒歩9～12分",
-        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
-      ],
-      "area": 60.0,
-      "commonfee": 6700,
-      "danchi_id": "20_320_0",
-      "danchi_name": "豊洲四丁目",
-      "floor": 3,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_320_0:000040307",
-      "layout": "1LDK",
-      "place": "東京都江東区豊洲4-10",
-      "rent": 179700,
-      "room_id": "000040307",
-      "room_name": "4号棟307号室",
-      "total": 186400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000040307"
     },
     "20_347_0:000110409": {
       "access": [
@@ -801,6 +737,27 @@
       "room_name": "412号室",
       "total": 109200,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4040_room.html?JKSS=000000412"
+    },
+    "20_476_0:000020402": {
+      "access": [
+        "都営三田線「蓮根」駅 徒歩3～7分",
+        "都営三田線「西台」駅 徒歩4～8分"
+      ],
+      "area": 33.0,
+      "commonfee": 4000,
+      "danchi_id": "20_476_0",
+      "danchi_name": "新蓮根",
+      "floor": 4,
+      "floor_all": 8,
+      "group": "東京23区:119",
+      "key": "20_476_0:000020402",
+      "layout": "1DK",
+      "place": "東京都板橋区蓮根2-30",
+      "rent": 95300,
+      "room_id": "000020402",
+      "room_name": "2号棟402号室",
+      "total": 99300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4760_room.html?JKSS=000020402"
     },
     "20_525_0:000060404": {
       "access": [

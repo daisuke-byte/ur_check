@@ -181,6 +181,11 @@
       "lon": 139.705093,
       "place": "東京都北区赤羽北2-22-10"
     },
+    "20_402_0": {
+      "lat": 35.705288,
+      "lon": 139.690384,
+      "place": "東京都新宿区北新宿3-27-3"
+    },
     "20_403_0": {
       "lat": 35.754383,
       "lon": 139.715408,
@@ -423,6 +428,27 @@
       "total": 86470,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000004401"
     },
+    "20_225_0:226030938": {
+      "access": [
+        "都営三田線「高島平」駅 徒歩2～11分",
+        "都営三田線「新高島平」駅 徒歩4～22分"
+      ],
+      "area": 48.0,
+      "commonfee": 4200,
+      "danchi_id": "20_225_0",
+      "danchi_name": "高島平",
+      "floor": 9,
+      "floor_all": 14,
+      "group": "東京23区:119",
+      "key": "20_225_0:226030938",
+      "layout": "2DK",
+      "place": "東京都板橋区高島平2",
+      "rent": 95300,
+      "room_id": "226030938",
+      "room_name": "2-26-3号棟938号室",
+      "total": 99500,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226030938"
+    },
     "20_225_0:226070107": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -549,26 +575,26 @@
       "total": 98700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233051011"
     },
-    "20_267_0:000020642": {
+    "20_232_0:000050503": {
       "access": [
-        "東京メトロ南北線「王子神谷」駅 徒歩2～5分",
-        "JR京浜東北・根岸線「東十条」駅 徒歩10～15分"
+        "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分",
+        "東京メトロ南北線「王子」駅バス7分 徒歩2～6分"
       ],
       "area": 48.0,
-      "commonfee": 4200,
-      "danchi_id": "20_267_0",
-      "danchi_name": "王子五丁目",
-      "floor": 6,
+      "commonfee": 3300,
+      "danchi_id": "20_232_0",
+      "danchi_name": "豊島五丁目",
+      "floor": 5,
       "floor_all": 14,
       "group": "東京23区:117",
-      "key": "20_267_0:000020642",
-      "layout": "1LDK",
-      "place": "東京都北区王子5-2",
-      "rent": 117400,
-      "room_id": "000020642",
-      "room_name": "2号棟642号室",
-      "total": 121600,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2670_room.html?JKSS=000020642"
+      "key": "20_232_0:000050503",
+      "layout": "2DK",
+      "place": "東京都北区豊島5-4",
+      "rent": 91600,
+      "room_id": "000050503",
+      "room_name": "5号棟503号室",
+      "total": 94900,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503"
     },
     "20_280_0:000010830": {
       "access": [
@@ -696,6 +722,26 @@
       "total": 134100,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4010_room.html?JKSS=000001405"
     },
+    "20_402_0:000000312": {
+      "access": [
+        "JR総武線ほか「東中野」駅 徒歩7分"
+      ],
+      "area": 40.0,
+      "commonfee": 7000,
+      "danchi_id": "20_402_0",
+      "danchi_name": "エステート北新宿",
+      "floor": 3,
+      "floor_all": 5,
+      "group": "東京23区:104",
+      "key": "20_402_0:000000312",
+      "layout": "1DK",
+      "place": "東京都新宿区北新宿3-27-3",
+      "rent": 146600,
+      "room_id": "000000312",
+      "room_name": "312号室",
+      "total": 153600,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4020_room.html?JKSS=000000312"
+    },
     "20_403_0:000000402": {
       "access": [
         "都営三田線「板橋区役所前」駅 徒歩9分",
@@ -759,28 +805,6 @@
       "total": 99300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4760_room.html?JKSS=000020402"
     },
-    "20_525_0:000060404": {
-      "access": [
-        "西武池袋線「大泉学園」駅 徒歩15～19分",
-        "西武池袋線「大泉学園」駅バス4分 徒歩6～9分",
-        "西武池袋線「石神井公園」駅 徒歩18～21分"
-      ],
-      "area": 56.0,
-      "commonfee": 9900,
-      "danchi_id": "20_525_0",
-      "danchi_name": "パークサイド石神井",
-      "floor": 4,
-      "floor_all": 11,
-      "group": "東京23区:120",
-      "key": "20_525_0:000060404",
-      "layout": "1LDK",
-      "place": "東京都練馬区石神井台3-26",
-      "rent": 141500,
-      "room_id": "000060404",
-      "room_name": "6号棟404号室",
-      "total": 151400,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000060404"
-    },
     "20_532_0:000000915": {
       "access": [
         "東武伊勢崎線（東京メトロ日比谷線直通）・東武大師線「西新井」駅 徒歩9分"
@@ -800,27 +824,6 @@
       "room_name": "915号室",
       "total": 168700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5320_room.html?JKSS=000000915"
-    },
-    "20_698_0:000220905": {
-      "access": [
-        "JR京浜東北・根岸線「王子」駅バス12分 徒歩1～2分",
-        "東京メトロ南北線「王子神谷」駅 徒歩19～21分"
-      ],
-      "area": 76.0,
-      "commonfee": 7800,
-      "danchi_id": "20_698_0",
-      "danchi_name": "ハートアイランド新田三番街",
-      "floor": 9,
-      "floor_all": 11,
-      "group": "東京23区:121",
-      "key": "20_698_0:000220905",
-      "layout": "3LDK",
-      "place": "東京都足立区新田3-35",
-      "rent": 155000,
-      "room_id": "000220905",
-      "room_name": "22号棟905号室",
-      "total": 162800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6980_room.html?JKSS=000220905"
     },
     "20_712_0:000321009": {
       "access": [

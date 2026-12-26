@@ -407,47 +407,6 @@
       "total": 86470,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000004401"
     },
-    "20_196_0:000201230": {
-      "access": [
-        "京急本線「雑色」駅 徒歩13～14分"
-      ],
-      "area": 43.0,
-      "commonfee": 3800,
-      "danchi_id": "20_196_0",
-      "danchi_name": "南六郷二丁目",
-      "floor": 12,
-      "floor_all": 14,
-      "group": "東京23区:111",
-      "key": "20_196_0:000201230",
-      "layout": "1K",
-      "place": "東京都大田区南六郷2-35",
-      "rent": 103100,
-      "room_id": "000201230",
-      "room_name": "2号棟1230号室",
-      "total": 106900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1960_room.html?JKSS=000201230"
-    },
-    "20_225_0:226070107": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 46.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 1,
-      "floor_all": 11,
-      "group": "東京23区:119",
-      "key": "20_225_0:226070107",
-      "layout": "2DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 101300,
-      "room_id": "226070107",
-      "room_name": "2-26-7号棟107号室",
-      "total": 105500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226070107"
-    },
     "20_225_0:228041112": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -635,28 +594,6 @@
       "total": 121900,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3730_room.html?JKSS=000000401"
     },
-    "20_396_0:000040708": {
-      "access": [
-        "都営新宿線「船堀」駅 徒歩7～8分",
-        "東京メトロ東西線「葛西」駅バス8分 徒歩3～5分",
-        "東京メトロ東西線「西葛西」駅バス11～13分 徒歩2～3分"
-      ],
-      "area": 65.0,
-      "commonfee": 3700,
-      "danchi_id": "20_396_0",
-      "danchi_name": "船堀六丁目パークハイツ",
-      "floor": 7,
-      "floor_all": 14,
-      "group": "東京23区:123",
-      "key": "20_396_0:000040708",
-      "layout": "3DK",
-      "place": "東京都江戸川区船堀6-5",
-      "rent": 155100,
-      "room_id": "000040708",
-      "room_name": "4号棟708号室",
-      "total": 158800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3960_room.html?JKSS=000040708"
-    },
     "20_401_0:000001405": {
       "access": [
         "JR埼京線「北赤羽」駅 徒歩5分"
@@ -697,28 +634,6 @@
       "room_name": "402号室",
       "total": 143400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4030_room.html?JKSS=000000402"
-    },
-    "20_442_0:000102011": {
-      "access": [
-        "都営新宿線「東大島」駅 徒歩3～5分",
-        "都営新宿線「船堀」駅 徒歩20～22分",
-        "JR総武線・東武亀戸線「亀戸」駅バス14分 徒歩10～11分"
-      ],
-      "area": 50.0,
-      "commonfee": 5000,
-      "danchi_id": "20_442_0",
-      "danchi_name": "小松川グリーンタウン セーラ小松川",
-      "floor": 20,
-      "floor_all": 33,
-      "group": "東京23区:123",
-      "key": "20_442_0:000102011",
-      "layout": "1LDK",
-      "place": "東京都江戸川区小松川1-5",
-      "rent": 137800,
-      "room_id": "000102011",
-      "room_name": "10号棟2011号室",
-      "total": 142800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4420_room.html?JKSS=000102011"
     },
     "20_525_0:000080204": {
       "access": [

@@ -121,6 +121,11 @@
       "lon": 139.725616,
       "place": "東京都北区赤羽南1-16"
     },
+    "20_319_0": {
+      "lat": 35.74725,
+      "lon": 139.848648,
+      "place": "東京都葛飾区青戸3-9-1"
+    },
     "20_320_0": {
       "lat": 35.653416,
       "lon": 139.801849,
@@ -382,28 +387,6 @@
     "東京23区"
   ],
   "vacancies": {
-    "20_130_0:000030405": {
-      "access": [
-        "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分",
-        "東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分",
-        "JR常磐線「北千住」駅バス16～18分 徒歩1～5分"
-      ],
-      "area": 40.0,
-      "commonfee": 3500,
-      "danchi_id": "20_130_0",
-      "danchi_name": "竹の塚第一",
-      "floor": 4,
-      "floor_all": 5,
-      "group": "東京23区:121",
-      "key": "20_130_0:000030405",
-      "layout": "2DK",
-      "place": "東京都足立区竹の塚3-11",
-      "rent": 77800,
-      "room_id": "000030405",
-      "room_name": "30号棟405号室",
-      "total": 81300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000030405"
-    },
     "20_160_0:000004401": {
       "access": [
         "東武伊勢崎線「西新井」駅 徒歩8～13分"
@@ -485,27 +468,6 @@
       "room_name": "2-28-4号棟1112号室",
       "total": 73700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112"
-    },
-    "20_225_0:232040122": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 1,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:232040122",
-      "layout": "1DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 73600,
-      "room_id": "232040122",
-      "room_name": "2-32-4号棟122号室",
-      "total": 77800,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=232040122"
     },
     "20_225_0:233020318": {
       "access": [
@@ -633,27 +595,25 @@
       "total": 88300,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2810_room.html?JKSS=000010614"
     },
-    "20_320_0:000041209": {
+    "20_319_0:000000415": {
       "access": [
-        "東京メトロ有楽町線「豊洲」駅 徒歩7～11分",
-        "ゆりかもめ「豊洲」駅 徒歩9～12分",
-        "JR京葉線「越中島」駅バス8分 徒歩6～9分"
+        "京成本線・京成押上線「青砥」駅 徒歩10分"
       ],
-      "area": 60.0,
-      "commonfee": 6700,
-      "danchi_id": "20_320_0",
-      "danchi_name": "豊洲四丁目",
-      "floor": 12,
-      "floor_all": 14,
-      "group": "東京23区:108",
-      "key": "20_320_0:000041209",
-      "layout": "1LDK",
-      "place": "東京都江東区豊洲4-10",
-      "rent": 181800,
-      "room_id": "000041209",
-      "room_name": "4号棟1209号室",
-      "total": 188500,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3200_room.html?JKSS=000041209"
+      "area": 65.0,
+      "commonfee": 3800,
+      "danchi_id": "20_319_0",
+      "danchi_name": "青戸第五",
+      "floor": 4,
+      "floor_all": 10,
+      "group": "東京23区:122",
+      "key": "20_319_0:000000415",
+      "layout": "3DK",
+      "place": "東京都葛飾区青戸3-9-1",
+      "rent": 132500,
+      "room_id": "000000415",
+      "room_name": "415号室",
+      "total": 136300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3190_room.html?JKSS=000000415"
     },
     "20_373_0:000000401": {
       "access": [
@@ -781,28 +741,6 @@
       "room_name": "8号棟204号室",
       "total": 138400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000080204"
-    },
-    "20_624_0:000023210": {
-      "access": [
-        "JR常磐線快速「南千住」駅 徒歩7～8分",
-        "東京メトロ日比谷線「南千住」駅 徒歩7～8分",
-        "つくばエクスプレス「南千住」駅 徒歩7～9分"
-      ],
-      "area": 58.0,
-      "commonfee": 5400,
-      "danchi_id": "20_624_0",
-      "danchi_name": "リバーハープタワー南千住",
-      "floor": 32,
-      "floor_all": 38,
-      "group": "東京23区:118",
-      "key": "20_624_0:000023210",
-      "layout": "1LDK",
-      "place": "東京都荒川区南千住4-9",
-      "rent": 181500,
-      "room_id": "000023210",
-      "room_name": "2号棟3210号室",
-      "total": 186900,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6240_room.html?JKSS=000023210"
     }
   }
 }

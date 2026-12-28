@@ -373,27 +373,6 @@
       "total": 73700,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112"
     },
-    "20_225_0:233020318": {
-      "access": [
-        "都営三田線「高島平」駅 徒歩2～11分",
-        "都営三田線「新高島平」駅 徒歩4～22分"
-      ],
-      "area": 33.0,
-      "commonfee": 4200,
-      "danchi_id": "20_225_0",
-      "danchi_name": "高島平",
-      "floor": 3,
-      "floor_all": 14,
-      "group": "東京23区:119",
-      "key": "20_225_0:233020318",
-      "layout": "1DK",
-      "place": "東京都板橋区高島平2",
-      "rent": 74100,
-      "room_id": "233020318",
-      "room_name": "2-33-2号棟318号室",
-      "total": 78300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
-    },
     "20_225_0:233020618": {
       "access": [
         "都営三田線「高島平」駅 徒歩2～11分",
@@ -457,27 +436,6 @@
       "room_name": "1号棟532号室",
       "total": 115000,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2950_room.html?JKSS=000010532"
-    },
-    "20_307_0:000050304": {
-      "access": [
-        "JR常磐線「金町」駅 徒歩8～9分",
-        "京成金町線「京成金町」駅 徒歩7～8分"
-      ],
-      "area": 63.0,
-      "commonfee": 4400,
-      "danchi_id": "20_307_0",
-      "danchi_name": "金町五丁目",
-      "floor": 3,
-      "floor_all": 4,
-      "group": "東京23区:122",
-      "key": "20_307_0:000050304",
-      "layout": "2LDK",
-      "place": "東京都葛飾区金町5-3",
-      "rent": 119900,
-      "room_id": "000050304",
-      "room_name": "5号棟304号室",
-      "total": 124300,
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3070_room.html?JKSS=000050304"
     },
     "20_380_0:000010505": {
       "access": [
@@ -543,6 +501,27 @@
       "room_name": "8号棟204号室",
       "total": 138400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000080204"
+    },
+    "20_712_0:000321009": {
+      "access": [
+        "JR京浜東北・根岸線「王子」駅バス12分 徒歩2分",
+        "東京メトロ南北線「王子神谷」駅 徒歩22～23分"
+      ],
+      "area": 69.0,
+      "commonfee": 6900,
+      "danchi_id": "20_712_0",
+      "danchi_name": "ハートアイランド新田四番街",
+      "floor": 10,
+      "floor_all": 14,
+      "group": "東京23区:121",
+      "key": "20_712_0:000321009",
+      "layout": "2LDK",
+      "place": "東京都足立区新田3-35",
+      "rent": 151800,
+      "room_id": "000321009",
+      "room_name": "32号棟1009号室",
+      "total": 158700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7120_room.html?JKSS=000321009"
     }
   }
 }

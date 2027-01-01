@@ -311,6 +311,11 @@
       "lon": 139.625595,
       "place": "東京都杉並区荻窪3-7"
     },
+    "30_312_0": {
+      "lat": 35.648842,
+      "lon": 139.908691,
+      "place": "千葉県浦安市美浜2"
+    },
     "30_512_0": {
       "lat": 35.641327,
       "lon": 139.920609,
@@ -325,6 +330,11 @@
       "lat": 35.639889,
       "lon": 139.919601,
       "place": "千葉県浦安市明海3-2"
+    },
+    "30_584_0": {
+      "lat": 35.642063,
+      "lon": 139.895004,
+      "place": "千葉県浦安市弁天1-21"
     }
   },
   "initialized": true,
@@ -353,6 +363,141 @@
       "room_name": "8号棟204号室",
       "total": 138400,
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5250_room.html?JKSS=000080204"
+    },
+    "30_312_0:000010203": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩6～12分"
+      ],
+      "area": 65.0,
+      "commonfee": 4400,
+      "danchi_id": "30_312_0",
+      "danchi_name": "浦安ニューシティ美浜西エステート",
+      "floor": 2,
+      "floor_all": 11,
+      "key": "30_312_0:000010203",
+      "layout": "1LDK",
+      "place": "千葉県浦安市美浜2",
+      "rent": 136900,
+      "room_id": "000010203",
+      "room_name": "1号棟203号室",
+      "total": 141300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3120_room.html?JKSS=000010203"
+    },
+    "30_312_0:000090303": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩6～12分"
+      ],
+      "area": 65.0,
+      "commonfee": 4400,
+      "danchi_id": "30_312_0",
+      "danchi_name": "浦安ニューシティ美浜西エステート",
+      "floor": 3,
+      "floor_all": 11,
+      "key": "30_312_0:000090303",
+      "layout": "1LDK",
+      "place": "千葉県浦安市美浜2",
+      "rent": 136800,
+      "room_id": "000090303",
+      "room_name": "9号棟303号室",
+      "total": 141200,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3120_room.html?JKSS=000090303"
+    },
+    "30_312_0:000100907": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩6～12分"
+      ],
+      "area": 65.0,
+      "commonfee": 4400,
+      "danchi_id": "30_312_0",
+      "danchi_name": "浦安ニューシティ美浜西エステート",
+      "floor": 9,
+      "floor_all": 11,
+      "key": "30_312_0:000100907",
+      "layout": "2LDK",
+      "place": "千葉県浦安市美浜2",
+      "rent": 138600,
+      "room_id": "000100907",
+      "room_name": "10号棟907号室",
+      "total": 143000,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_3120_room.html?JKSS=000100907"
+    },
+    "30_512_0:000020901": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩22～26分 又はバス7～10分 徒歩1～4分"
+      ],
+      "area": 58.0,
+      "commonfee": 7100,
+      "danchi_id": "30_512_0",
+      "danchi_name": "浦安マリナイースト２１望海の街",
+      "floor": 9,
+      "floor_all": 11,
+      "key": "30_512_0:000020901",
+      "layout": "2LDK",
+      "place": "千葉県浦安市明海4-2",
+      "rent": 145200,
+      "room_id": "000020901",
+      "room_name": "2号棟901号室",
+      "total": 152300,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5120_room.html?JKSS=000020901"
+    },
+    "30_512_0:000112608": {
+      "access": [
+        "JR京葉線「新浦安」駅 徒歩22～26分 又はバス7～10分 徒歩1～4分"
+      ],
+      "area": 54.0,
+      "commonfee": 7100,
+      "danchi_id": "30_512_0",
+      "danchi_name": "浦安マリナイースト２１望海の街",
+      "floor": 26,
+      "floor_all": 28,
+      "key": "30_512_0:000112608",
+      "layout": "1LDK",
+      "place": "千葉県浦安市明海4-2",
+      "rent": 164300,
+      "room_id": "000112608",
+      "room_name": "11号棟2608号室",
+      "total": 171400,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5120_room.html?JKSS=000112608"
+    },
+    "30_584_0:000030305": {
+      "access": [
+        "JR京葉線「舞浜」駅 徒歩17～20分",
+        "JR京葉線「新浦安」駅 徒歩28～30分"
+      ],
+      "area": 71.0,
+      "commonfee": 4600,
+      "danchi_id": "30_584_0",
+      "danchi_name": "コンフォール舞浜（コンフォール浦安弁天）",
+      "floor": 3,
+      "floor_all": 3,
+      "key": "30_584_0:000030305",
+      "layout": "3LDK",
+      "place": "千葉県浦安市弁天1-21",
+      "rent": 172100,
+      "room_id": "000030305",
+      "room_name": "3号棟305号室",
+      "total": 176700,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5840_room.html?JKSS=000030305"
+    },
+    "30_584_0:000070305": {
+      "access": [
+        "JR京葉線「舞浜」駅 徒歩17～20分",
+        "JR京葉線「新浦安」駅 徒歩28～30分"
+      ],
+      "area": 71.0,
+      "commonfee": 4600,
+      "danchi_id": "30_584_0",
+      "danchi_name": "コンフォール舞浜（コンフォール浦安弁天）",
+      "floor": 3,
+      "floor_all": 3,
+      "key": "30_584_0:000070305",
+      "layout": "3LDK",
+      "place": "千葉県浦安市弁天1-21",
+      "rent": 184500,
+      "room_id": "000070305",
+      "room_name": "7号棟305号室",
+      "total": 189100,
+      "url": "https://www.ur-net.go.jp/chintai/kanto/chiba/30_5840_room.html?JKSS=000070305"
     }
   }
 }
